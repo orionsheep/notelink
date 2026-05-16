@@ -1,0 +1,321 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-size: 16px;
+  --background: #ffffff;
+  --foreground: #030213;
+  --card: #ffffff;
+  --card-foreground: #030213;
+  --popover: #ffffff;
+  --popover-foreground: #030213;
+  --border: rgba(0, 0, 0, 0.1);
+  --input: transparent;
+  --muted: #ececf0;
+  --muted-foreground: #717182;
+  --accent: #e9ebef;
+  --accent-foreground: #030213;
+  --secondary: #f1f2f5;
+  --secondary-foreground: #030213;
+  --primary: #030213;
+  --primary-foreground: #ffffff;
+  --destructive: #d4183d;
+  --destructive-foreground: #ffffff;
+  --input-background: #f3f3f5;
+  --switch-background: #cbced4;
+  --ring: #a1a1aa;
+  --radius: 0.625rem;
+  color: var(--foreground);
+  background: var(--background);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--background);
+  color: var(--foreground);
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+.graph-shell canvas {
+  outline: none;
+}
+
+html {
+  font-size: var(--font-size);
+}
+
+h1,
+h2,
+h3,
+h4,
+label,
+button {
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+h1 {
+  font-size: 1.5rem;
+}
+
+h2 {
+  font-size: 1.25rem;
+}
+
+h3 {
+  font-size: 1.125rem;
+}
+
+@media (hover: hover) {
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: transparent transparent;
+  }
+
+  *:hover {
+    scrollbar-color: rgb(0 0 0 / 0.18) transparent;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+  background: transparent;
+}
+
+::-webkit-scrollbar-track,
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  border: 2px solid transparent;
+  border-radius: 999px;
+  background-color: transparent;
+  background-clip: padding-box;
+}
+
+*:hover::-webkit-scrollbar-thumb {
+  background-color: rgb(0 0 0 / 0.18);
+  background-clip: padding-box;
+}
+
+::-webkit-scrollbar-thumb:hover,
+::-webkit-scrollbar-thumb:active {
+  background-color: rgb(0 0 0 / 0.35) !important;
+  background-clip: padding-box;
+}
+
+.dark *:hover::-webkit-scrollbar-thumb,
+[style*="#0b0f14"] *:hover::-webkit-scrollbar-thumb,
+[style*="#050505"] *:hover::-webkit-scrollbar-thumb {
+  background-color: rgb(255 255 255 / 0.18);
+}
+
+[data-radix-scroll-area-scrollbar],
+[data-slot="scroll-area-scrollbar"] {
+  display: none !important;
+}
+
+.notelink-markdown {
+  color: var(--foreground);
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.notelink-markdown h1,
+.notelink-markdown h2,
+.notelink-markdown h3 {
+  margin: 1.35rem 0 0.5rem;
+  font-weight: 650;
+  line-height: 1.35;
+}
+
+.notelink-markdown h1 {
+  font-size: 1.5rem;
+}
+
+.notelink-markdown h2 {
+  font-size: 1.25rem;
+}
+
+.notelink-markdown h3 {
+  font-size: 1.05rem;
+}
+
+.notelink-markdown p,
+.notelink-markdown ul,
+.notelink-markdown ol {
+  margin: 0.5rem 0;
+}
+
+.notelink-markdown ul,
+.notelink-markdown ol {
+  padding-left: 1.25rem;
+}
+
+.notelink-markdown a {
+  color: #4f46e5;
+  text-decoration: underline;
+  text-decoration-style: dotted;
+}
+
+.notelink-markdown code {
+  border-radius: 0.25rem;
+  background: var(--accent);
+  padding: 0.1rem 0.35rem;
+  font-size: 0.9em;
+}
+
+.notelink-markdown blockquote {
+  margin: 0.75rem 0;
+  border-left: 3px solid rgb(79 70 229 / 0.35);
+  padding-left: 0.9rem;
+  color: var(--muted-foreground);
+}
+
+.notelink-markdown .notelink-table-wrap {
+  margin: 0.9rem 0 1rem;
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+}
+
+.notelink-markdown table {
+  width: 100%;
+  min-width: max-content;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+
+.notelink-markdown th,
+.notelink-markdown td {
+  border-bottom: 1px solid var(--border);
+  padding: 0.55rem 0.7rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.notelink-markdown th {
+  background: var(--muted);
+  color: var(--foreground);
+  font-weight: 650;
+}
+
+.notelink-markdown tr:last-child td {
+  border-bottom: 0;
+}
+
+.notelink-wikilink {
+  display: inline;
+  border-radius: 0.25rem;
+  color: #4f46e5;
+  text-decoration-line: underline;
+  text-decoration-style: dotted;
+  text-underline-offset: 3px;
+}
+
+.notelink-wikilink:hover {
+  background: rgb(79 70 229 / 0.08);
+}
+
+.notelink-qa-markdown {
+  color: var(--foreground);
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.notelink-qa-markdown h1,
+.notelink-qa-markdown h2,
+.notelink-qa-markdown h3 {
+  margin: 0.85rem 0 0.35rem;
+  font-weight: 650;
+  line-height: 1.35;
+}
+
+.notelink-qa-markdown h1:first-child,
+.notelink-qa-markdown h2:first-child,
+.notelink-qa-markdown h3:first-child,
+.notelink-qa-markdown p:first-child,
+.notelink-qa-markdown ul:first-child,
+.notelink-qa-markdown ol:first-child {
+  margin-top: 0;
+}
+
+.notelink-qa-markdown h1 {
+  font-size: 1.15rem;
+}
+
+.notelink-qa-markdown h2 {
+  font-size: 1.05rem;
+}
+
+.notelink-qa-markdown h3 {
+  font-size: 0.98rem;
+}
+
+.notelink-qa-markdown p,
+.notelink-qa-markdown ul,
+.notelink-qa-markdown ol {
+  margin: 0.35rem 0;
+}
+
+.notelink-qa-markdown ul,
+.notelink-qa-markdown ol {
+  padding-left: 1.15rem;
+}
+
+.notelink-qa-markdown li + li {
+  margin-top: 0.2rem;
+}
+
+.notelink-qa-markdown a {
+  color: #4f46e5;
+  text-decoration: underline;
+  text-decoration-style: dotted;
+}
+
+.notelink-qa-markdown code {
+  border-radius: 0.25rem;
+  background: var(--accent);
+  padding: 0.08rem 0.3rem;
+  font-size: 0.9em;
+}
+
+.notelink-qa-markdown .notelink-table-wrap {
+  margin: 0.7rem 0;
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+}
+
+.notelink-qa-markdown table {
+  width: 100%;
+  min-width: max-content;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+}
+
+.notelink-qa-markdown th,
+.notelink-qa-markdown td {
+  border-bottom: 1px solid var(--border);
+  padding: 0.42rem 0.55rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.notelink-qa-markdown th {
+  background: var(--muted);
+  font-weight: 650;
+}

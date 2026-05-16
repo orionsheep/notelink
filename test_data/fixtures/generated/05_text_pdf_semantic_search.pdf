@@ -1,0 +1,68 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 322 >>
+stream
+BT
+/F1 16 Tf
+72 760 Td
+(NoteLink Text PDF Fixture) Tj
+/F1 11 Tf
+0 -28 Td
+(Page 1: Semantic search converts each chunk into an embedding vector.) Tj
+0 -17 Td
+(RAG uses Top-K retrieval and reranking before the model answers.) Tj
+0 -17 Td
+(Every answer must cite source chunks from the current knowledge base.) Tj
+0 -17 Td
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 341 >>
+stream
+BT
+/F1 16 Tf
+72 760 Td
+(NoteLink Text PDF Fixture) Tj
+/F1 11 Tf
+0 -28 Td
+(Page 2: Graph nodes come from wiki pages and normalized concepts.) Tj
+0 -17 Td
+(Edges come from wiki links such as prerequisite, contains, contrasts, and applies_to.) Tj
+0 -17 Td
+(Deleting a document must remove chunks, relations, and stale citations.) Tj
+0 -17 Td
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000000570 00000 n 
+0000000696 00000 n 
+0000001088 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1214
+%%EOF

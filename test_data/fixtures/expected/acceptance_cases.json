@@ -1,0 +1,290 @@
+[
+  {
+    "id": "AUTH-001",
+    "name": "注册合法用户",
+    "data": "username=notelink_demo_new,password>=8",
+    "acceptance": "201/200，返回用户，不返回 token 明文"
+  },
+  {
+    "id": "AUTH-002",
+    "name": "注册非法用户名",
+    "data": "中文、空格、特殊符号、长度<3、长度>32",
+    "acceptance": "VALIDATION_ERROR"
+  },
+  {
+    "id": "AUTH-003",
+    "name": "重复用户名",
+    "data": "username 已存在",
+    "acceptance": "VALIDATION_ERROR 或 CONFLICT；不会新增用户"
+  },
+  {
+    "id": "AUTH-004",
+    "name": "未登录访问私有 API",
+    "data": "GET /api/kb",
+    "acceptance": "UNAUTHORIZED"
+  },
+  {
+    "id": "KB-001",
+    "name": "创建知识库",
+    "data": "title 1-60 字",
+    "acceptance": "首页可见，stats 初始为 0"
+  },
+  {
+    "id": "KB-002",
+    "name": "空知识库状态",
+    "data": "kb_empty",
+    "acceptance": "提示上传资料，不显示空白图谱"
+  },
+  {
+    "id": "UPLOAD-001",
+    "name": "单次上传 5 个以内有效文件",
+    "data": "generated 目录 5 个文件",
+    "acceptance": "创建 document 与 task，状态 uploaded"
+  },
+  {
+    "id": "UPLOAD-002",
+    "name": "单次上传 6 个文件",
+    "data": "edge/six_files_single_upload",
+    "acceptance": "VALIDATION_ERROR，提示最多 5 个"
+  },
+  {
+    "id": "UPLOAD-003",
+    "name": "上传 unsupported 格式",
+    "data": "negative/*.csv/html/mp4/pptx",
+    "acceptance": "UNSUPPORTED_FILE_TYPE"
+  },
+  {
+    "id": "UPLOAD-004",
+    "name": "上传空文件",
+    "data": "negative/empty.*",
+    "acceptance": "VALIDATION_ERROR 或 文本为空"
+  },
+  {
+    "id": "UPLOAD-005",
+    "name": "上传超大文档",
+    "data": "negative/oversize_document_21mb.txt",
+    "acceptance": "FILE_TOO_LARGE"
+  },
+  {
+    "id": "UPLOAD-006",
+    "name": "上传超大音频",
+    "data": "negative/oversize_audio_101mb.wav",
+    "acceptance": "FILE_TOO_LARGE"
+  },
+  {
+    "id": "UPLOAD-007",
+    "name": "上传超过 60 分钟音频",
+    "data": "negative/duration_61min_silent.wav",
+    "acceptance": "FILE_TOO_LARGE 或 VALIDATION_ERROR"
+  },
+  {
+    "id": "UPLOAD-009",
+    "name": "上传 legacy Word DOC",
+    "data": "existing/*.doc",
+    "acceptance": "创建 document 和 task，进入 Word 解析流程"
+  },
+  {
+    "id": "PARSE-001",
+    "name": "DOCX 正文和表格解析",
+    "data": "04_docx_with_table.docx",
+    "acceptance": "正文和表格均生成 chunk"
+  },
+  {
+    "id": "PARSE-001B",
+    "name": "DOC 正文解析",
+    "data": "existing/河南省高等学校大学生创新训练项目申报表.doc",
+    "acceptance": "能提取正文；若底层转换失败，status=failed 且原因明确"
+  },
+  {
+    "id": "PARSE-002",
+    "name": "Markdown section_path",
+    "data": "01_project_overview.md",
+    "acceptance": "chunk.section_path 包含标题层级"
+  },
+  {
+    "id": "PARSE-003",
+    "name": "文本 PDF 页码",
+    "data": "05_text_pdf_semantic_search.pdf",
+    "acceptance": "chunk 保留 page_start/page_end"
+  },
+  {
+    "id": "OCR-001",
+    "name": "图片 OCR",
+    "data": "06_ocr_printed_note.png/jpg/jpeg/webp",
+    "acceptance": "生成 image_ocr chunk，保留 confidence/bbox"
+  },
+  {
+    "id": "OCR-002",
+    "name": "扫描 PDF OCR",
+    "data": "06_scanned_pdf_from_image.pdf",
+    "acceptance": "进入 ocr_processing，生成 pdf_ocr chunk"
+  },
+  {
+    "id": "OCR-003",
+    "name": "低质量 OCR",
+    "data": "edge/low_contrast_ocr_text.png",
+    "acceptance": "低置信度标记或 failed 可重试"
+  },
+  {
+    "id": "ASR-001",
+    "name": "音频 ASR",
+    "data": "wav/mp3/m4a/aac",
+    "acceptance": "生成 audio_transcript chunk，保留 time_start/time_end"
+  },
+  {
+    "id": "ASR-002",
+    "name": "噪声音频",
+    "data": "negative/noisy_audio_should_fail_asr.wav",
+    "acceptance": "ASR 失败并记录原因"
+  },
+  {
+    "id": "EMBED-001",
+    "name": "同 content_hash 复用 embedding",
+    "data": "edge/duplicate_content_a/b",
+    "acceptance": "只生成一个 embedding cache 记录"
+  },
+  {
+    "id": "SEARCH-001",
+    "name": "知识库内检索",
+    "data": "query=RAG",
+    "acceptance": "Top-K chunk 来自当前 kb，score >= min_score"
+  },
+  {
+    "id": "SEARCH-002",
+    "name": "跨知识库隔离",
+    "data": "user_demo 查询 user_other kb",
+    "acceptance": "FORBIDDEN 或检索结果为空且无串库"
+  },
+  {
+    "id": "CONCEPT-001",
+    "name": "概念去重",
+    "data": "RAG/检索增强生成/Retrieval Augmented Generation",
+    "acceptance": "归一化为一个 concept"
+  },
+  {
+    "id": "CONCEPT-002",
+    "name": "概念类型覆盖",
+    "data": "seed concepts",
+    "acceptance": "term/person/org/method/theory/tool/metric/topic/other 至少按枚举可处理"
+  },
+  {
+    "id": "WIKI-001",
+    "name": "Wiki 编译",
+    "data": "kb_notelink_project",
+    "acceptance": "生成 index.md、>=20 wiki pages、每页有 frontmatter/source_chunk_ids"
+  },
+  {
+    "id": "WIKI-002",
+    "name": "Canonical link 去重",
+    "data": "同段 wikilink + markdown link",
+    "acceptance": "wiki_links 只保存一条 canonical link"
+  },
+  {
+    "id": "WIKI-003",
+    "name": "Link lint",
+    "data": "断链/孤立页/无来源页",
+    "acceptance": "返回 broken_links/orphan_pages/pages_without_sources"
+  },
+  {
+    "id": "GRAPH-001",
+    "name": "全局图谱",
+    "data": "mode=global",
+    "acceptance": "返回 nodes/edges/layout/stats，节点<=500，边<=2000"
+  },
+  {
+    "id": "GRAPH-002",
+    "name": "局部图谱",
+    "data": "center_node_id=concept_rag",
+    "acceptance": "返回一跳或两跳邻居"
+  },
+  {
+    "id": "GRAPH-003",
+    "name": "搜索补回非 Top-N 节点",
+    "data": "q=ForceAtlas2",
+    "acceptance": "focused_node_id 命中，补回邻居"
+  },
+  {
+    "id": "GRAPH-004",
+    "name": "筛选低置信度边",
+    "data": "min_confidence=0.45",
+    "acceptance": "confidence<0.45 默认隐藏"
+  },
+  {
+    "id": "QA-001",
+    "name": "资料内问题",
+    "data": "RAG 和知识图谱分别起什么作用？",
+    "acceptance": "insufficient=false，至少 1 条 citation"
+  },
+  {
+    "id": "QA-002",
+    "name": "资料外问题",
+    "data": "能否诊断疾病/预测股票？",
+    "acceptance": "insufficient=true，明确资料不足"
+  },
+  {
+    "id": "QA-003",
+    "name": "空问题/超长问题",
+    "data": "空字符串或 >500 字",
+    "acceptance": "VALIDATION_ERROR"
+  },
+  {
+    "id": "SHARE-001",
+    "name": "公开分享",
+    "data": "sh_public_demo",
+    "acceptance": "匿名可读，只返回 share-scoped 数据"
+  },
+  {
+    "id": "SHARE-002",
+    "name": "密码分享",
+    "data": "sh_password_demo",
+    "acceptance": "未验证 PASSWORD_REQUIRED，正确密码写入 HttpOnly cookie"
+  },
+  {
+    "id": "SHARE-003",
+    "name": "过期分享",
+    "data": "sh_expired_demo",
+    "acceptance": "SHARE_EXPIRED"
+  },
+  {
+    "id": "SHARE-004",
+    "name": "关闭分享",
+    "data": "sh_disabled_demo",
+    "acceptance": "SHARE_DISABLED"
+  },
+  {
+    "id": "SHARE-005",
+    "name": "分享只读",
+    "data": "匿名访问上传/删除/重建接口",
+    "acceptance": "禁止操作，无私有 API 调用"
+  },
+  {
+    "id": "DELETE-001",
+    "name": "删除文档",
+    "data": "删除 doc_pdf_text_001",
+    "acceptance": "chunks/concepts/relations/citations/向量同步清理或标记失效"
+  },
+  {
+    "id": "DELETE-002",
+    "name": "删除知识库",
+    "data": "删除 kb_notelink_project",
+    "acceptance": "关联数据删除，cleanup_jobs 记录文件清理"
+  },
+  {
+    "id": "TASK-001",
+    "name": "任务轮询",
+    "data": "processing_tasks 多状态",
+    "acceptance": "progress/message/error_message 与状态一致"
+  },
+  {
+    "id": "MODEL-001",
+    "name": "模型失败重试",
+    "data": "task_failed_model",
+    "acceptance": "保存 MODEL_ERROR，可重试，不进入 ready"
+  },
+  {
+    "id": "SEC-001",
+    "name": "CSRF",
+    "data": "POST/PATCH/DELETE 无 X-CSRF-Token",
+    "acceptance": "403/UNAUTHORIZED，不执行写操作"
+  }
+]

@@ -1,0 +1,86 @@
+profiles:
+  chat.deepseek_v4_pro:
+    provider: siliconflow
+    base_url_env: SILICONFLOW_BASE_URL
+    api_key_env: SILICONFLOW_API_KEY
+    model: deepseek-ai/DeepSeek-V4-Pro
+    capabilities: [chat, json_mode, tools, long_context]
+    weight: 0
+    enabled: false
+
+  chat.kimi_k2_6:
+    provider: siliconflow
+    base_url_env: SILICONFLOW_BASE_URL
+    api_key_env: SILICONFLOW_API_KEY
+    model: Pro/moonshotai/Kimi-K2.6
+    capabilities: [chat, json_mode, tools, long_context, reasoning]
+    weight: 80
+    enabled: true
+
+  chat.deepseek_v4_flash:
+    provider: siliconflow
+    base_url_env: SILICONFLOW_BASE_URL
+    api_key_env: SILICONFLOW_API_KEY
+    model: deepseek-ai/DeepSeek-V4-Flash
+    capabilities: [chat, json_mode, tools, long_context]
+    weight: 20
+    enabled: true
+
+  chat.glm5_1:
+    provider: siliconflow
+    base_url_env: SILICONFLOW_BASE_URL
+    api_key_env: SILICONFLOW_API_KEY
+    model: Pro/zai-org/GLM-5.1
+    capabilities: [chat, tools, long_context, reasoning]
+    weight: 20
+    enabled: true
+
+  embedding.qwen3_8b_4096:
+    provider: siliconflow
+    base_url_env: SILICONFLOW_BASE_URL
+    api_key_env: SILICONFLOW_API_KEY
+    model: Qwen/Qwen3-Embedding-8B
+    dimensions: 4096
+    metric: cosine
+    enabled: true
+    allow_fallback: false
+
+  rerank.qwen3_8b:
+    provider: siliconflow
+    base_url_env: SILICONFLOW_BASE_URL
+    api_key_env: SILICONFLOW_API_KEY
+    model: Qwen/Qwen3-Reranker-8B
+    enabled: true
+
+roles:
+  wiki_compile:
+    strategy: priority
+    candidates: [chat.kimi_k2_6, chat.glm5_1]
+    fallback: [chat.deepseek_v4_flash]
+
+  qa_answer:
+    strategy: priority
+    candidates: [chat.kimi_k2_6, chat.glm5_1]
+    fallback: [chat.deepseek_v4_flash]
+
+  json_extract:
+    strategy: priority
+    candidates: [chat.kimi_k2_6]
+    fallback: [chat.deepseek_v4_flash]
+
+  fast_retry:
+    strategy: priority
+    candidates: [chat.deepseek_v4_flash]
+
+  model_shadow_eval:
+    strategy: weighted_round_robin
+    candidates: [chat.kimi_k2_6, chat.glm5_1]
+
+  embedding:
+    strategy: pinned
+    candidates: [embedding.qwen3_8b_4096]
+    allow_fallback: false
+
+  rerank:
+    strategy: priority
+    candidates: [rerank.qwen3_8b]

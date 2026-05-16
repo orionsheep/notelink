@@ -1,0 +1,1844 @@
+{
+  "generated_at": "2026-05-14T10:00:00+08:00",
+  "users": [
+    {
+      "id": "user_demo",
+      "username": "notelink_demo",
+      "name": "NoteLink 演示用户"
+    },
+    {
+      "id": "user_other",
+      "username": "notelink_other",
+      "name": "跨用户隔离测试用户"
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "id": "kb_empty",
+      "user_id": "user_demo",
+      "title": "空知识库",
+      "description": "验证空状态"
+    },
+    {
+      "id": "kb_notelink_project",
+      "user_id": "user_demo",
+      "title": "NoteLink 大创项目资料",
+      "description": "覆盖 Demo 主链路"
+    },
+    {
+      "id": "kb_other_user",
+      "user_id": "user_other",
+      "title": "他人私有知识库",
+      "description": "验证 FORBIDDEN"
+    }
+  ],
+  "documents": [
+    {
+      "id": "doc_md_001",
+      "knowledge_base_id": "kb_notelink_project",
+      "filename": "01_project_overview.md",
+      "file_ext": "markdown",
+      "source_type": "markdown",
+      "status": "ready",
+      "chunk_count": 1,
+      "error_message": null
+    },
+    {
+      "id": "doc_markdown_002",
+      "knowledge_base_id": "kb_notelink_project",
+      "filename": "02_markdown_extension.markdown",
+      "file_ext": "markdown",
+      "source_type": "markdown",
+      "status": "ready",
+      "chunk_count": 1,
+      "error_message": null
+    },
+    {
+      "id": "doc_txt_001",
+      "knowledge_base_id": "kb_notelink_project",
+      "filename": "03_mvp_scope.txt",
+      "file_ext": "txt",
+      "source_type": "txt",
+      "status": "ready",
+      "chunk_count": 1,
+      "error_message": null
+    },
+    {
+      "id": "doc_docx_001",
+      "knowledge_base_id": "kb_notelink_project",
+      "filename": "04_docx_with_table.docx",
+      "file_ext": "docx",
+      "source_type": "docx",
+      "status": "ready",
+      "chunk_count": 1,
+      "error_message": null
+    },
+    {
+      "id": "doc_doc_001",
+      "knowledge_base_id": "kb_notelink_project",
+      "filename": "河南省高等学校大学生创新训练项目申报表.doc",
+      "file_ext": "doc",
+      "source_type": "doc",
+      "status": "ready",
+      "chunk_count": 1,
+      "error_message": null
+    },
+    {
+      "id": "doc_pdf_text_001",
+      "knowledge_base_id": "kb_notelink_project",
+      "filename": "05_text_pdf_semantic_search.pdf",
+      "file_ext": "pdf",
+      "source_type": "pdf_text",
+      "status": "ready",
+      "chunk_count": 1,
+      "error_message": null
+    },
+    {
+      "id": "doc_png_001",
+      "knowledge_base_id": "kb_notelink_project",
+      "filename": "06_ocr_printed_note.png",
+      "file_ext": "png",
+      "source_type": "image_ocr",
+      "status": "ready",
+      "chunk_count": 1,
+      "error_message": null
+    },
+    {
+      "id": "doc_pdf_ocr_001",
+      "knowledge_base_id": "kb_notelink_project",
+      "filename": "06_scanned_pdf_from_image.pdf",
+      "file_ext": "pdf",
+      "source_type": "pdf_ocr",
+      "status": "ready",
+      "chunk_count": 1,
+      "error_message": null
+    },
+    {
+      "id": "doc_audio_wav_001",
+      "knowledge_base_id": "kb_notelink_project",
+      "filename": "07_asr_meeting_note.wav",
+      "file_ext": "wav",
+      "source_type": "audio_transcript",
+      "status": "ready",
+      "chunk_count": 1,
+      "error_message": null
+    },
+    {
+      "id": "doc_audio_mp3_001",
+      "knowledge_base_id": "kb_notelink_project",
+      "filename": "08_asr_meeting_note.mp3",
+      "file_ext": "mp3",
+      "source_type": "audio_transcript",
+      "status": "ready",
+      "chunk_count": 1,
+      "error_message": null
+    },
+    {
+      "id": "doc_failed_ocr",
+      "knowledge_base_id": "kb_notelink_project",
+      "filename": "low_contrast_ocr_text.png",
+      "file_ext": "png",
+      "source_type": "image_ocr",
+      "status": "failed",
+      "chunk_count": 0,
+      "error_message": "OCR 置信度过低，未生成可用文本"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "chk_001",
+      "knowledge_base_id": "kb_notelink_project",
+      "document_id": "doc_md_001",
+      "chunk_index": 0,
+      "text": "01_project_overview.md 中说明 RAG、知识图谱、LLM Wiki、引用溯源和资料问答之间的关系。",
+      "page_start": null,
+      "page_end": null,
+      "section_path": "MVP 链路",
+      "source_type": "markdown",
+      "ocr_confidence": null,
+      "time_start": null,
+      "time_end": null,
+      "bbox": null,
+      "token_count": 88,
+      "content_hash": "hash_chunk_001"
+    },
+    {
+      "id": "chk_002",
+      "knowledge_base_id": "kb_notelink_project",
+      "document_id": "doc_markdown_002",
+      "chunk_index": 0,
+      "text": "02_markdown_extension.markdown 中说明 RAG、知识图谱、LLM Wiki、引用溯源和资料问答之间的关系。",
+      "page_start": null,
+      "page_end": null,
+      "section_path": "MVP 链路",
+      "source_type": "markdown",
+      "ocr_confidence": null,
+      "time_start": null,
+      "time_end": null,
+      "bbox": null,
+      "token_count": 88,
+      "content_hash": "hash_chunk_002"
+    },
+    {
+      "id": "chk_003",
+      "knowledge_base_id": "kb_notelink_project",
+      "document_id": "doc_txt_001",
+      "chunk_index": 0,
+      "text": "03_mvp_scope.txt 中说明 RAG、知识图谱、LLM Wiki、引用溯源和资料问答之间的关系。",
+      "page_start": null,
+      "page_end": null,
+      "section_path": null,
+      "source_type": "txt",
+      "ocr_confidence": null,
+      "time_start": null,
+      "time_end": null,
+      "bbox": null,
+      "token_count": 88,
+      "content_hash": "hash_chunk_003"
+    },
+    {
+      "id": "chk_004",
+      "knowledge_base_id": "kb_notelink_project",
+      "document_id": "doc_docx_001",
+      "chunk_index": 0,
+      "text": "04_docx_with_table.docx 中说明 RAG、知识图谱、LLM Wiki、引用溯源和资料问答之间的关系。",
+      "page_start": null,
+      "page_end": null,
+      "section_path": "MVP 链路",
+      "source_type": "docx",
+      "ocr_confidence": null,
+      "time_start": null,
+      "time_end": null,
+      "bbox": null,
+      "token_count": 88,
+      "content_hash": "hash_chunk_004"
+    },
+    {
+      "id": "chk_005",
+      "knowledge_base_id": "kb_notelink_project",
+      "document_id": "doc_doc_001",
+      "chunk_index": 0,
+      "text": "河南省高等学校大学生创新训练项目申报表.doc 中说明 RAG、知识图谱、LLM Wiki、引用溯源和资料问答之间的关系。",
+      "page_start": null,
+      "page_end": null,
+      "section_path": null,
+      "source_type": "doc",
+      "ocr_confidence": null,
+      "time_start": null,
+      "time_end": null,
+      "bbox": null,
+      "token_count": 88,
+      "content_hash": "hash_chunk_005"
+    },
+    {
+      "id": "chk_006",
+      "knowledge_base_id": "kb_notelink_project",
+      "document_id": "doc_pdf_text_001",
+      "chunk_index": 0,
+      "text": "05_text_pdf_semantic_search.pdf 中说明 RAG、知识图谱、LLM Wiki、引用溯源和资料问答之间的关系。",
+      "page_start": 1,
+      "page_end": 1,
+      "section_path": null,
+      "source_type": "pdf_text",
+      "ocr_confidence": null,
+      "time_start": null,
+      "time_end": null,
+      "bbox": null,
+      "token_count": 88,
+      "content_hash": "hash_chunk_006"
+    },
+    {
+      "id": "chk_007",
+      "knowledge_base_id": "kb_notelink_project",
+      "document_id": "doc_png_001",
+      "chunk_index": 0,
+      "text": "06_ocr_printed_note.png 中说明 RAG、知识图谱、LLM Wiki、引用溯源和资料问答之间的关系。",
+      "page_start": null,
+      "page_end": null,
+      "section_path": null,
+      "source_type": "image_ocr",
+      "ocr_confidence": 0.91,
+      "time_start": null,
+      "time_end": null,
+      "bbox": "[80,170,1320,800]",
+      "token_count": 88,
+      "content_hash": "hash_chunk_007"
+    },
+    {
+      "id": "chk_008",
+      "knowledge_base_id": "kb_notelink_project",
+      "document_id": "doc_pdf_ocr_001",
+      "chunk_index": 0,
+      "text": "06_scanned_pdf_from_image.pdf 中说明 RAG、知识图谱、LLM Wiki、引用溯源和资料问答之间的关系。",
+      "page_start": 1,
+      "page_end": 1,
+      "section_path": null,
+      "source_type": "pdf_ocr",
+      "ocr_confidence": 0.91,
+      "time_start": null,
+      "time_end": null,
+      "bbox": null,
+      "token_count": 88,
+      "content_hash": "hash_chunk_008"
+    },
+    {
+      "id": "chk_009",
+      "knowledge_base_id": "kb_notelink_project",
+      "document_id": "doc_audio_wav_001",
+      "chunk_index": 0,
+      "text": "07_asr_meeting_note.wav 中说明 RAG、知识图谱、LLM Wiki、引用溯源和资料问答之间的关系。",
+      "page_start": null,
+      "page_end": null,
+      "section_path": null,
+      "source_type": "audio_transcript",
+      "ocr_confidence": null,
+      "time_start": 0.0,
+      "time_end": 12.0,
+      "bbox": null,
+      "token_count": 88,
+      "content_hash": "hash_chunk_009"
+    },
+    {
+      "id": "chk_010",
+      "knowledge_base_id": "kb_notelink_project",
+      "document_id": "doc_audio_mp3_001",
+      "chunk_index": 0,
+      "text": "08_asr_meeting_note.mp3 中说明 RAG、知识图谱、LLM Wiki、引用溯源和资料问答之间的关系。",
+      "page_start": null,
+      "page_end": null,
+      "section_path": null,
+      "source_type": "audio_transcript",
+      "ocr_confidence": null,
+      "time_start": 0.0,
+      "time_end": 12.0,
+      "bbox": null,
+      "token_count": 88,
+      "content_hash": "hash_chunk_010"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "concept_rag",
+      "knowledge_base_id": "kb_notelink_project",
+      "canonical_name": "rag",
+      "display_name": "RAG",
+      "type": "method",
+      "summary": "RAG 是 NoteLink 测试知识库中的核心概念，必须带来源 chunk。",
+      "frequency": 8,
+      "source_document_count": 4,
+      "degree": 9,
+      "weight": 0.92,
+      "aliases": [
+        "检索增强生成",
+        "Retrieval Augmented Generation"
+      ]
+    },
+    {
+      "id": "concept_vector_search",
+      "knowledge_base_id": "kb_notelink_project",
+      "canonical_name": "向量检索",
+      "display_name": "向量检索",
+      "type": "method",
+      "summary": "向量检索 是 NoteLink 测试知识库中的核心概念，必须带来源 chunk。",
+      "frequency": 7,
+      "source_document_count": 3,
+      "degree": 8,
+      "weight": 0.88,
+      "aliases": [
+        "semantic search",
+        "vector search"
+      ]
+    },
+    {
+      "id": "concept_pgvector",
+      "knowledge_base_id": "kb_notelink_project",
+      "canonical_name": "pgvector",
+      "display_name": "pgvector",
+      "type": "tool",
+      "summary": "pgvector 是 NoteLink 测试知识库中的核心概念，必须带来源 chunk。",
+      "frequency": 4,
+      "source_document_count": 2,
+      "degree": 4,
+      "weight": 0.62,
+      "aliases": [
+        "PostgreSQL vector"
+      ]
+    },
+    {
+      "id": "concept_wiki",
+      "knowledge_base_id": "kb_notelink_project",
+      "canonical_name": "llm-wiki",
+      "display_name": "LLM Wiki",
+      "type": "method",
+      "summary": "LLM Wiki 是 NoteLink 测试知识库中的核心概念，必须带来源 chunk。",
+      "frequency": 7,
+      "source_document_count": 4,
+      "degree": 8,
+      "weight": 0.86,
+      "aliases": [
+        "Markdown Wiki",
+        "知识库编译层"
+      ]
+    },
+    {
+      "id": "concept_graph",
+      "knowledge_base_id": "kb_notelink_project",
+      "canonical_name": "知识图谱",
+      "display_name": "知识图谱",
+      "type": "term",
+      "summary": "知识图谱 是 NoteLink 测试知识库中的核心概念，必须带来源 chunk。",
+      "frequency": 9,
+      "source_document_count": 5,
+      "degree": 10,
+      "weight": 0.95,
+      "aliases": [
+        "Knowledge Graph"
+      ]
+    },
+    {
+      "id": "concept_citation",
+      "knowledge_base_id": "kb_notelink_project",
+      "canonical_name": "引用溯源",
+      "display_name": "引用溯源",
+      "type": "method",
+      "summary": "引用溯源 是 NoteLink 测试知识库中的核心概念，必须带来源 chunk。",
+      "frequency": 6,
+      "source_document_count": 4,
+      "degree": 7,
+      "weight": 0.84,
+      "aliases": [
+        "citation grounding"
+      ]
+    },
+    {
+      "id": "concept_ocr",
+      "knowledge_base_id": "kb_notelink_project",
+      "canonical_name": "ocr",
+      "display_name": "OCR",
+      "type": "tool",
+      "summary": "OCR 是 NoteLink 测试知识库中的核心概念，必须带来源 chunk。",
+      "frequency": 5,
+      "source_document_count": 3,
+      "degree": 4,
+      "weight": 0.66,
+      "aliases": [
+        "文字识别"
+      ]
+    },
+    {
+      "id": "concept_asr",
+      "knowledge_base_id": "kb_notelink_project",
+      "canonical_name": "asr",
+      "display_name": "ASR",
+      "type": "tool",
+      "summary": "ASR 是 NoteLink 测试知识库中的核心概念，必须带来源 chunk。",
+      "frequency": 5,
+      "source_document_count": 3,
+      "degree": 4,
+      "weight": 0.65,
+      "aliases": [
+        "语音转写"
+      ]
+    },
+    {
+      "id": "concept_chunk",
+      "knowledge_base_id": "kb_notelink_project",
+      "canonical_name": "文本切块",
+      "display_name": "文本切块",
+      "type": "method",
+      "summary": "文本切块 是 NoteLink 测试知识库中的核心概念，必须带来源 chunk。",
+      "frequency": 6,
+      "source_document_count": 4,
+      "degree": 6,
+      "weight": 0.78,
+      "aliases": [
+        "chunking"
+      ]
+    },
+    {
+      "id": "concept_rerank",
+      "knowledge_base_id": "kb_notelink_project",
+      "canonical_name": "rerank",
+      "display_name": "Rerank",
+      "type": "method",
+      "summary": "Rerank 是 NoteLink 测试知识库中的核心概念，必须带来源 chunk。",
+      "frequency": 3,
+      "source_document_count": 2,
+      "degree": 4,
+      "weight": 0.56,
+      "aliases": [
+        "精排"
+      ]
+    },
+    {
+      "id": "concept_link_lint",
+      "knowledge_base_id": "kb_notelink_project",
+      "canonical_name": "link-lint",
+      "display_name": "Link Lint",
+      "type": "method",
+      "summary": "Link Lint 是 NoteLink 测试知识库中的核心概念，必须带来源 chunk。",
+      "frequency": 4,
+      "source_document_count": 2,
+      "degree": 5,
+      "weight": 0.64,
+      "aliases": [
+        "链接校验"
+      ]
+    },
+    {
+      "id": "concept_hermes",
+      "knowledge_base_id": "kb_notelink_project",
+      "canonical_name": "hermes-agent",
+      "display_name": "Hermes Agent",
+      "type": "tool",
+      "summary": "Hermes Agent 是 NoteLink 测试知识库中的核心概念，必须带来源 chunk。",
+      "frequency": 5,
+      "source_document_count": 2,
+      "degree": 5,
+      "weight": 0.68,
+      "aliases": [
+        "Hermes"
+      ]
+    },
+    {
+      "id": "concept_celery",
+      "knowledge_base_id": "kb_notelink_project",
+      "canonical_name": "celery",
+      "display_name": "Celery",
+      "type": "tool",
+      "summary": "Celery 是 NoteLink 测试知识库中的核心概念，必须带来源 chunk。",
+      "frequency": 3,
+      "source_document_count": 2,
+      "degree": 3,
+      "weight": 0.48,
+      "aliases": [
+        "异步任务队列"
+      ]
+    },
+    {
+      "id": "concept_share",
+      "knowledge_base_id": "kb_notelink_project",
+      "canonical_name": "只读分享",
+      "display_name": "只读分享",
+      "type": "topic",
+      "summary": "只读分享 是 NoteLink 测试知识库中的核心概念，必须带来源 chunk。",
+      "frequency": 4,
+      "source_document_count": 2,
+      "degree": 4,
+      "weight": 0.58,
+      "aliases": [
+        "share link"
+      ]
+    },
+    {
+      "id": "concept_metrics",
+      "knowledge_base_id": "kb_notelink_project",
+      "canonical_name": "知识资产统计",
+      "display_name": "知识资产统计",
+      "type": "metric",
+      "summary": "知识资产统计 是 NoteLink 测试知识库中的核心概念，必须带来源 chunk。",
+      "frequency": 4,
+      "source_document_count": 3,
+      "degree": 4,
+      "weight": 0.6,
+      "aliases": [
+        "asset metrics"
+      ]
+    },
+    {
+      "id": "concept_qa",
+      "knowledge_base_id": "kb_notelink_project",
+      "canonical_name": "资料问答",
+      "display_name": "资料问答",
+      "type": "topic",
+      "summary": "资料问答 是 NoteLink 测试知识库中的核心概念，必须带来源 chunk。",
+      "frequency": 6,
+      "source_document_count": 4,
+      "degree": 7,
+      "weight": 0.82,
+      "aliases": [
+        "source grounded QA"
+      ]
+    },
+    {
+      "id": "concept_frontmatter",
+      "knowledge_base_id": "kb_notelink_project",
+      "canonical_name": "wiki-frontmatter",
+      "display_name": "Wiki Frontmatter",
+      "type": "term",
+      "summary": "Wiki Frontmatter 是 NoteLink 测试知识库中的核心概念，必须带来源 chunk。",
+      "frequency": 3,
+      "source_document_count": 2,
+      "degree": 3,
+      "weight": 0.46,
+      "aliases": [
+        "YAML frontmatter"
+      ]
+    },
+    {
+      "id": "concept_alias",
+      "knowledge_base_id": "kb_notelink_project",
+      "canonical_name": "概念归一化",
+      "display_name": "概念归一化",
+      "type": "method",
+      "summary": "概念归一化 是 NoteLink 测试知识库中的核心概念，必须带来源 chunk。",
+      "frequency": 4,
+      "source_document_count": 2,
+      "degree": 4,
+      "weight": 0.59,
+      "aliases": [
+        "alias merge"
+      ]
+    },
+    {
+      "id": "concept_forceatlas2",
+      "knowledge_base_id": "kb_notelink_project",
+      "canonical_name": "forceatlas2",
+      "display_name": "ForceAtlas2",
+      "type": "method",
+      "summary": "ForceAtlas2 是 NoteLink 测试知识库中的核心概念，必须带来源 chunk。",
+      "frequency": 2,
+      "source_document_count": 1,
+      "degree": 2,
+      "weight": 0.34,
+      "aliases": [
+        "力导向布局"
+      ]
+    },
+    {
+      "id": "concept_sigma",
+      "knowledge_base_id": "kb_notelink_project",
+      "canonical_name": "sigma.js",
+      "display_name": "Sigma.js",
+      "type": "tool",
+      "summary": "Sigma.js 是 NoteLink 测试知识库中的核心概念，必须带来源 chunk。",
+      "frequency": 2,
+      "source_document_count": 1,
+      "degree": 2,
+      "weight": 0.32,
+      "aliases": [
+        "WebGL graph"
+      ]
+    },
+    {
+      "id": "concept_model_router",
+      "knowledge_base_id": "kb_notelink_project",
+      "canonical_name": "modelrouter",
+      "display_name": "ModelRouter",
+      "type": "tool",
+      "summary": "ModelRouter 是 NoteLink 测试知识库中的核心概念，必须带来源 chunk。",
+      "frequency": 4,
+      "source_document_count": 2,
+      "degree": 3,
+      "weight": 0.52,
+      "aliases": [
+        "模型路由"
+      ]
+    },
+    {
+      "id": "concept_embedding_cache",
+      "knowledge_base_id": "kb_notelink_project",
+      "canonical_name": "embedding-cache",
+      "display_name": "Embedding Cache",
+      "type": "term",
+      "summary": "Embedding Cache 是 NoteLink 测试知识库中的核心概念，必须带来源 chunk。",
+      "frequency": 3,
+      "source_document_count": 2,
+      "degree": 3,
+      "weight": 0.45,
+      "aliases": [
+        "向量缓存"
+      ]
+    },
+    {
+      "id": "concept_insufficient",
+      "knowledge_base_id": "kb_notelink_project",
+      "canonical_name": "资料不足策略",
+      "display_name": "资料不足策略",
+      "type": "method",
+      "summary": "资料不足策略 是 NoteLink 测试知识库中的核心概念，必须带来源 chunk。",
+      "frequency": 4,
+      "source_document_count": 3,
+      "degree": 4,
+      "weight": 0.6,
+      "aliases": [
+        "insufficient answer"
+      ]
+    },
+    {
+      "id": "concept_access_control",
+      "knowledge_base_id": "kb_notelink_project",
+      "canonical_name": "知识库隔离",
+      "display_name": "知识库隔离",
+      "type": "topic",
+      "summary": "知识库隔离 是 NoteLink 测试知识库中的核心概念，必须带来源 chunk。",
+      "frequency": 3,
+      "source_document_count": 2,
+      "degree": 4,
+      "weight": 0.55,
+      "aliases": [
+        "kb isolation"
+      ]
+    },
+    {
+      "id": "concept_cleanup",
+      "knowledge_base_id": "kb_notelink_project",
+      "canonical_name": "补偿清理任务",
+      "display_name": "补偿清理任务",
+      "type": "method",
+      "summary": "补偿清理任务 是 NoteLink 测试知识库中的核心概念，必须带来源 chunk。",
+      "frequency": 2,
+      "source_document_count": 1,
+      "degree": 2,
+      "weight": 0.31,
+      "aliases": [
+        "cleanup_jobs"
+      ]
+    },
+    {
+      "id": "concept_password_share",
+      "knowledge_base_id": "kb_notelink_project",
+      "canonical_name": "分享密码",
+      "display_name": "分享密码",
+      "type": "term",
+      "summary": "分享密码 是 NoteLink 测试知识库中的核心概念，必须带来源 chunk。",
+      "frequency": 2,
+      "source_document_count": 1,
+      "degree": 2,
+      "weight": 0.3,
+      "aliases": [
+        "password protected share"
+      ]
+    },
+    {
+      "id": "concept_expiry",
+      "knowledge_base_id": "kb_notelink_project",
+      "canonical_name": "分享有效期",
+      "display_name": "分享有效期",
+      "type": "term",
+      "summary": "分享有效期 是 NoteLink 测试知识库中的核心概念，必须带来源 chunk。",
+      "frequency": 2,
+      "source_document_count": 1,
+      "degree": 2,
+      "weight": 0.3,
+      "aliases": [
+        "share expiry"
+      ]
+    },
+    {
+      "id": "concept_health",
+      "knowledge_base_id": "kb_notelink_project",
+      "canonical_name": "健康管理资料",
+      "display_name": "健康管理资料",
+      "type": "topic",
+      "summary": "健康管理资料 是 NoteLink 测试知识库中的核心概念，必须带来源 chunk。",
+      "frequency": 2,
+      "source_document_count": 1,
+      "degree": 1,
+      "weight": 0.22,
+      "aliases": [
+        "health KB"
+      ]
+    },
+    {
+      "id": "concept_course",
+      "knowledge_base_id": "kb_notelink_project",
+      "canonical_name": "课程复习资料",
+      "display_name": "课程复习资料",
+      "type": "topic",
+      "summary": "课程复习资料 是 NoteLink 测试知识库中的核心概念，必须带来源 chunk。",
+      "frequency": 2,
+      "source_document_count": 1,
+      "degree": 1,
+      "weight": 0.22,
+      "aliases": [
+        "exam review KB"
+      ]
+    },
+    {
+      "id": "concept_startup",
+      "knowledge_base_id": "kb_notelink_project",
+      "canonical_name": "大创项目资料",
+      "display_name": "大创项目资料",
+      "type": "topic",
+      "summary": "大创项目资料 是 NoteLink 测试知识库中的核心概念，必须带来源 chunk。",
+      "frequency": 5,
+      "source_document_count": 4,
+      "degree": 5,
+      "weight": 0.72,
+      "aliases": [
+        "innovation project"
+      ]
+    }
+  ],
+  "wiki_pages": [
+    {
+      "id": "wiki_rag",
+      "knowledge_base_id": "kb_notelink_project",
+      "concept_id": "concept_rag",
+      "title": "RAG",
+      "slug": "rag",
+      "page_type": "method",
+      "relative_path": "concepts/rag.md",
+      "source_chunk_ids": [
+        "chk_001",
+        "chk_004"
+      ],
+      "confidence": 0.92,
+      "confidence_level": "high",
+      "lint_status": "ok"
+    },
+    {
+      "id": "wiki_vector_search",
+      "knowledge_base_id": "kb_notelink_project",
+      "concept_id": "concept_vector_search",
+      "title": "向量检索",
+      "slug": "向量检索",
+      "page_type": "method",
+      "relative_path": "concepts/向量检索.md",
+      "source_chunk_ids": [
+        "chk_001",
+        "chk_004"
+      ],
+      "confidence": 0.88,
+      "confidence_level": "high",
+      "lint_status": "ok"
+    },
+    {
+      "id": "wiki_pgvector",
+      "knowledge_base_id": "kb_notelink_project",
+      "concept_id": "concept_pgvector",
+      "title": "pgvector",
+      "slug": "pgvector",
+      "page_type": "concept",
+      "relative_path": "concepts/pgvector.md",
+      "source_chunk_ids": [
+        "chk_001",
+        "chk_004"
+      ],
+      "confidence": 0.62,
+      "confidence_level": "medium",
+      "lint_status": "ok"
+    },
+    {
+      "id": "wiki_wiki",
+      "knowledge_base_id": "kb_notelink_project",
+      "concept_id": "concept_wiki",
+      "title": "LLM Wiki",
+      "slug": "llm-wiki",
+      "page_type": "method",
+      "relative_path": "concepts/llm-wiki.md",
+      "source_chunk_ids": [
+        "chk_001",
+        "chk_004"
+      ],
+      "confidence": 0.86,
+      "confidence_level": "high",
+      "lint_status": "ok"
+    },
+    {
+      "id": "wiki_graph",
+      "knowledge_base_id": "kb_notelink_project",
+      "concept_id": "concept_graph",
+      "title": "知识图谱",
+      "slug": "知识图谱",
+      "page_type": "concept",
+      "relative_path": "concepts/知识图谱.md",
+      "source_chunk_ids": [
+        "chk_001",
+        "chk_004"
+      ],
+      "confidence": 0.95,
+      "confidence_level": "high",
+      "lint_status": "ok"
+    },
+    {
+      "id": "wiki_citation",
+      "knowledge_base_id": "kb_notelink_project",
+      "concept_id": "concept_citation",
+      "title": "引用溯源",
+      "slug": "引用溯源",
+      "page_type": "method",
+      "relative_path": "concepts/引用溯源.md",
+      "source_chunk_ids": [
+        "chk_001",
+        "chk_004"
+      ],
+      "confidence": 0.84,
+      "confidence_level": "high",
+      "lint_status": "ok"
+    },
+    {
+      "id": "wiki_ocr",
+      "knowledge_base_id": "kb_notelink_project",
+      "concept_id": "concept_ocr",
+      "title": "OCR",
+      "slug": "ocr",
+      "page_type": "concept",
+      "relative_path": "concepts/ocr.md",
+      "source_chunk_ids": [
+        "chk_001",
+        "chk_004"
+      ],
+      "confidence": 0.66,
+      "confidence_level": "medium",
+      "lint_status": "ok"
+    },
+    {
+      "id": "wiki_asr",
+      "knowledge_base_id": "kb_notelink_project",
+      "concept_id": "concept_asr",
+      "title": "ASR",
+      "slug": "asr",
+      "page_type": "concept",
+      "relative_path": "concepts/asr.md",
+      "source_chunk_ids": [
+        "chk_001",
+        "chk_004"
+      ],
+      "confidence": 0.65,
+      "confidence_level": "medium",
+      "lint_status": "ok"
+    },
+    {
+      "id": "wiki_chunk",
+      "knowledge_base_id": "kb_notelink_project",
+      "concept_id": "concept_chunk",
+      "title": "文本切块",
+      "slug": "文本切块",
+      "page_type": "method",
+      "relative_path": "concepts/文本切块.md",
+      "source_chunk_ids": [
+        "chk_001",
+        "chk_004"
+      ],
+      "confidence": 0.78,
+      "confidence_level": "medium",
+      "lint_status": "ok"
+    },
+    {
+      "id": "wiki_rerank",
+      "knowledge_base_id": "kb_notelink_project",
+      "concept_id": "concept_rerank",
+      "title": "Rerank",
+      "slug": "rerank",
+      "page_type": "method",
+      "relative_path": "concepts/rerank.md",
+      "source_chunk_ids": [
+        "chk_001",
+        "chk_004"
+      ],
+      "confidence": 0.56,
+      "confidence_level": "medium",
+      "lint_status": "ok"
+    },
+    {
+      "id": "wiki_link_lint",
+      "knowledge_base_id": "kb_notelink_project",
+      "concept_id": "concept_link_lint",
+      "title": "Link Lint",
+      "slug": "link-lint",
+      "page_type": "method",
+      "relative_path": "concepts/link-lint.md",
+      "source_chunk_ids": [
+        "chk_001",
+        "chk_004"
+      ],
+      "confidence": 0.64,
+      "confidence_level": "medium",
+      "lint_status": "ok"
+    },
+    {
+      "id": "wiki_hermes",
+      "knowledge_base_id": "kb_notelink_project",
+      "concept_id": "concept_hermes",
+      "title": "Hermes Agent",
+      "slug": "hermes-agent",
+      "page_type": "concept",
+      "relative_path": "concepts/hermes-agent.md",
+      "source_chunk_ids": [
+        "chk_001",
+        "chk_004"
+      ],
+      "confidence": 0.68,
+      "confidence_level": "medium",
+      "lint_status": "ok"
+    },
+    {
+      "id": "wiki_celery",
+      "knowledge_base_id": "kb_notelink_project",
+      "concept_id": "concept_celery",
+      "title": "Celery",
+      "slug": "celery",
+      "page_type": "concept",
+      "relative_path": "concepts/celery.md",
+      "source_chunk_ids": [
+        "chk_001",
+        "chk_004"
+      ],
+      "confidence": 0.48,
+      "confidence_level": "medium",
+      "lint_status": "ok"
+    },
+    {
+      "id": "wiki_share",
+      "knowledge_base_id": "kb_notelink_project",
+      "concept_id": "concept_share",
+      "title": "只读分享",
+      "slug": "只读分享",
+      "page_type": "topic",
+      "relative_path": "concepts/只读分享.md",
+      "source_chunk_ids": [
+        "chk_001",
+        "chk_004"
+      ],
+      "confidence": 0.58,
+      "confidence_level": "medium",
+      "lint_status": "ok"
+    },
+    {
+      "id": "wiki_metrics",
+      "knowledge_base_id": "kb_notelink_project",
+      "concept_id": "concept_metrics",
+      "title": "知识资产统计",
+      "slug": "知识资产统计",
+      "page_type": "concept",
+      "relative_path": "concepts/知识资产统计.md",
+      "source_chunk_ids": [
+        "chk_001",
+        "chk_004"
+      ],
+      "confidence": 0.6,
+      "confidence_level": "medium",
+      "lint_status": "ok"
+    },
+    {
+      "id": "wiki_qa",
+      "knowledge_base_id": "kb_notelink_project",
+      "concept_id": "concept_qa",
+      "title": "资料问答",
+      "slug": "资料问答",
+      "page_type": "topic",
+      "relative_path": "concepts/资料问答.md",
+      "source_chunk_ids": [
+        "chk_001",
+        "chk_004"
+      ],
+      "confidence": 0.82,
+      "confidence_level": "high",
+      "lint_status": "ok"
+    },
+    {
+      "id": "wiki_frontmatter",
+      "knowledge_base_id": "kb_notelink_project",
+      "concept_id": "concept_frontmatter",
+      "title": "Wiki Frontmatter",
+      "slug": "wiki-frontmatter",
+      "page_type": "concept",
+      "relative_path": "concepts/wiki-frontmatter.md",
+      "source_chunk_ids": [
+        "chk_001",
+        "chk_004"
+      ],
+      "confidence": 0.46,
+      "confidence_level": "medium",
+      "lint_status": "ok"
+    },
+    {
+      "id": "wiki_alias",
+      "knowledge_base_id": "kb_notelink_project",
+      "concept_id": "concept_alias",
+      "title": "概念归一化",
+      "slug": "概念归一化",
+      "page_type": "method",
+      "relative_path": "concepts/概念归一化.md",
+      "source_chunk_ids": [
+        "chk_001",
+        "chk_004"
+      ],
+      "confidence": 0.59,
+      "confidence_level": "medium",
+      "lint_status": "ok"
+    },
+    {
+      "id": "wiki_forceatlas2",
+      "knowledge_base_id": "kb_notelink_project",
+      "concept_id": "concept_forceatlas2",
+      "title": "ForceAtlas2",
+      "slug": "forceatlas2",
+      "page_type": "method",
+      "relative_path": "concepts/forceatlas2.md",
+      "source_chunk_ids": [
+        "chk_001",
+        "chk_004"
+      ],
+      "confidence": 0.34,
+      "confidence_level": "medium",
+      "lint_status": "ok"
+    },
+    {
+      "id": "wiki_sigma",
+      "knowledge_base_id": "kb_notelink_project",
+      "concept_id": "concept_sigma",
+      "title": "Sigma.js",
+      "slug": "sigma.js",
+      "page_type": "concept",
+      "relative_path": "concepts/sigma.js.md",
+      "source_chunk_ids": [
+        "chk_001",
+        "chk_004"
+      ],
+      "confidence": 0.32,
+      "confidence_level": "medium",
+      "lint_status": "ok"
+    },
+    {
+      "id": "wiki_model_router",
+      "knowledge_base_id": "kb_notelink_project",
+      "concept_id": "concept_model_router",
+      "title": "ModelRouter",
+      "slug": "modelrouter",
+      "page_type": "concept",
+      "relative_path": "concepts/modelrouter.md",
+      "source_chunk_ids": [
+        "chk_001",
+        "chk_004"
+      ],
+      "confidence": 0.52,
+      "confidence_level": "medium",
+      "lint_status": "ok"
+    },
+    {
+      "id": "wiki_embedding_cache",
+      "knowledge_base_id": "kb_notelink_project",
+      "concept_id": "concept_embedding_cache",
+      "title": "Embedding Cache",
+      "slug": "embedding-cache",
+      "page_type": "concept",
+      "relative_path": "concepts/embedding-cache.md",
+      "source_chunk_ids": [
+        "chk_001",
+        "chk_004"
+      ],
+      "confidence": 0.45,
+      "confidence_level": "medium",
+      "lint_status": "ok"
+    },
+    {
+      "id": "wiki_insufficient",
+      "knowledge_base_id": "kb_notelink_project",
+      "concept_id": "concept_insufficient",
+      "title": "资料不足策略",
+      "slug": "资料不足策略",
+      "page_type": "method",
+      "relative_path": "concepts/资料不足策略.md",
+      "source_chunk_ids": [
+        "chk_001",
+        "chk_004"
+      ],
+      "confidence": 0.6,
+      "confidence_level": "medium",
+      "lint_status": "ok"
+    },
+    {
+      "id": "wiki_access_control",
+      "knowledge_base_id": "kb_notelink_project",
+      "concept_id": "concept_access_control",
+      "title": "知识库隔离",
+      "slug": "知识库隔离",
+      "page_type": "topic",
+      "relative_path": "concepts/知识库隔离.md",
+      "source_chunk_ids": [
+        "chk_001",
+        "chk_004"
+      ],
+      "confidence": 0.55,
+      "confidence_level": "medium",
+      "lint_status": "ok"
+    }
+  ],
+  "wiki_links": [
+    {
+      "id": "wikilink_001",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_page_id": "wiki_vector_search",
+      "target_page_id": "wiki_rag",
+      "target_slug": "rag",
+      "anchor_text": "prerequisite",
+      "link_type": "prerequisite",
+      "source_chunk_ids": [
+        "chk_001"
+      ],
+      "confidence": 0.88,
+      "is_broken": 0
+    },
+    {
+      "id": "wikilink_002",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_page_id": "wiki_rag",
+      "target_page_id": "wiki_qa",
+      "target_slug": "qa",
+      "anchor_text": "applies_to",
+      "link_type": "mentions",
+      "source_chunk_ids": [
+        "chk_001"
+      ],
+      "confidence": 0.86,
+      "is_broken": 0
+    },
+    {
+      "id": "wikilink_003",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_page_id": "wiki_citation",
+      "target_page_id": "wiki_qa",
+      "target_slug": "qa",
+      "anchor_text": "part_of",
+      "link_type": "mentions",
+      "source_chunk_ids": [
+        "chk_001"
+      ],
+      "confidence": 0.82,
+      "is_broken": 0
+    },
+    {
+      "id": "wikilink_004",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_page_id": "wiki_wiki",
+      "target_page_id": "wiki_graph",
+      "target_slug": "graph",
+      "anchor_text": "defines",
+      "link_type": "mentions",
+      "source_chunk_ids": [
+        "chk_001"
+      ],
+      "confidence": 0.8,
+      "is_broken": 0
+    },
+    {
+      "id": "wikilink_005",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_page_id": "wiki_link_lint",
+      "target_page_id": "wiki_wiki",
+      "target_slug": "wiki",
+      "anchor_text": "applies_to",
+      "link_type": "mentions",
+      "source_chunk_ids": [
+        "chk_001"
+      ],
+      "confidence": 0.76,
+      "is_broken": 0
+    },
+    {
+      "id": "wikilink_006",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_page_id": "wiki_chunk",
+      "target_page_id": "wiki_embedding_cache",
+      "target_slug": "embedding-cache",
+      "anchor_text": "prerequisite",
+      "link_type": "prerequisite",
+      "source_chunk_ids": [
+        "chk_001"
+      ],
+      "confidence": 0.7,
+      "is_broken": 0
+    },
+    {
+      "id": "wikilink_007",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_page_id": "wiki_pgvector",
+      "target_page_id": "wiki_vector_search",
+      "target_slug": "vector-search",
+      "anchor_text": "example_of",
+      "link_type": "mentions",
+      "source_chunk_ids": [
+        "chk_001"
+      ],
+      "confidence": 0.74,
+      "is_broken": 0
+    },
+    {
+      "id": "wikilink_008",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_page_id": "wiki_ocr",
+      "target_page_id": "wiki_chunk",
+      "target_slug": "chunk",
+      "anchor_text": "step_of",
+      "link_type": "mentions",
+      "source_chunk_ids": [
+        "chk_001"
+      ],
+      "confidence": 0.72,
+      "is_broken": 0
+    },
+    {
+      "id": "wikilink_009",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_page_id": "wiki_asr",
+      "target_page_id": "wiki_chunk",
+      "target_slug": "chunk",
+      "anchor_text": "step_of",
+      "link_type": "mentions",
+      "source_chunk_ids": [
+        "chk_001"
+      ],
+      "confidence": 0.72,
+      "is_broken": 0
+    },
+    {
+      "id": "wikilink_010",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_page_id": "wiki_alias",
+      "target_page_id": "wiki_graph",
+      "target_slug": "graph",
+      "anchor_text": "applies_to",
+      "link_type": "mentions",
+      "source_chunk_ids": [
+        "chk_001"
+      ],
+      "confidence": 0.69,
+      "is_broken": 0
+    },
+    {
+      "id": "wikilink_011",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_page_id": "wiki_forceatlas2",
+      "target_page_id": "wiki_graph",
+      "target_slug": "graph",
+      "anchor_text": "applies_to",
+      "link_type": "mentions",
+      "source_chunk_ids": [
+        "chk_001"
+      ],
+      "confidence": 0.63,
+      "is_broken": 0
+    },
+    {
+      "id": "wikilink_012",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_page_id": "wiki_sigma",
+      "target_page_id": "wiki_graph",
+      "target_slug": "graph",
+      "anchor_text": "applies_to",
+      "link_type": "mentions",
+      "source_chunk_ids": [
+        "chk_001"
+      ],
+      "confidence": 0.62,
+      "is_broken": 0
+    },
+    {
+      "id": "wikilink_013",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_page_id": "wiki_model_router",
+      "target_page_id": "wiki_hermes",
+      "target_slug": "hermes",
+      "anchor_text": "applies_to",
+      "link_type": "mentions",
+      "source_chunk_ids": [
+        "chk_001"
+      ],
+      "confidence": 0.68,
+      "is_broken": 0
+    },
+    {
+      "id": "wikilink_014",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_page_id": "wiki_celery",
+      "target_page_id": "wiki_hermes",
+      "target_slug": "hermes",
+      "anchor_text": "applies_to",
+      "link_type": "mentions",
+      "source_chunk_ids": [
+        "chk_001"
+      ],
+      "confidence": 0.61,
+      "is_broken": 0
+    },
+    {
+      "id": "wikilink_015",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_page_id": "wiki_share",
+      "target_page_id": "wiki_access_control",
+      "target_slug": "access-control",
+      "anchor_text": "contains",
+      "link_type": "mentions",
+      "source_chunk_ids": [
+        "chk_001"
+      ],
+      "confidence": 0.65,
+      "is_broken": 0
+    },
+    {
+      "id": "wikilink_018",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_page_id": "wiki_insufficient",
+      "target_page_id": "wiki_qa",
+      "target_slug": "qa",
+      "anchor_text": "applies_to",
+      "link_type": "mentions",
+      "source_chunk_ids": [
+        "chk_001"
+      ],
+      "confidence": 0.81,
+      "is_broken": 0
+    },
+    {
+      "id": "wikilink_019",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_page_id": "wiki_metrics",
+      "target_page_id": "wiki_graph",
+      "target_slug": "graph",
+      "anchor_text": "related_to",
+      "link_type": "mentions",
+      "source_chunk_ids": [
+        "chk_001"
+      ],
+      "confidence": 0.55,
+      "is_broken": 0
+    },
+    {
+      "id": "wikilink_021",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_page_id": "wiki_frontmatter",
+      "target_page_id": "wiki_wiki",
+      "target_slug": "wiki",
+      "anchor_text": "part_of",
+      "link_type": "mentions",
+      "source_chunk_ids": [
+        "chk_001"
+      ],
+      "confidence": 0.66,
+      "is_broken": 0
+    },
+    {
+      "id": "wikilink_022",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_page_id": "wiki_rerank",
+      "target_page_id": "wiki_rag",
+      "target_slug": "rag",
+      "anchor_text": "part_of",
+      "link_type": "mentions",
+      "source_chunk_ids": [
+        "chk_001"
+      ],
+      "confidence": 0.77,
+      "is_broken": 0
+    },
+    {
+      "id": "wikilink_026",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_page_id": "wiki_graph",
+      "target_page_id": "wiki_qa",
+      "target_slug": "qa",
+      "anchor_text": "contrasts",
+      "link_type": "mentions",
+      "source_chunk_ids": [
+        "chk_001"
+      ],
+      "confidence": 0.64,
+      "is_broken": 0
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_concept_id": "concept_vector_search",
+      "target_concept_id": "concept_rag",
+      "relation_type": "prerequisite",
+      "description": "向量检索是 RAG 的前置步骤。",
+      "evidence_chunk_id": "chk_001",
+      "confidence": 0.88,
+      "weight": 1.76
+    },
+    {
+      "id": "rel_002",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_concept_id": "concept_rag",
+      "target_concept_id": "concept_qa",
+      "relation_type": "applies_to",
+      "description": "RAG 应用于资料问答。",
+      "evidence_chunk_id": "chk_001",
+      "confidence": 0.86,
+      "weight": 1.72
+    },
+    {
+      "id": "rel_003",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_concept_id": "concept_citation",
+      "target_concept_id": "concept_qa",
+      "relation_type": "part_of",
+      "description": "引用溯源是问答结果的组成部分。",
+      "evidence_chunk_id": "chk_001",
+      "confidence": 0.82,
+      "weight": 1.64
+    },
+    {
+      "id": "rel_004",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_concept_id": "concept_wiki",
+      "target_concept_id": "concept_graph",
+      "relation_type": "defines",
+      "description": "LLM Wiki 为图谱节点和边提供事实源。",
+      "evidence_chunk_id": "chk_001",
+      "confidence": 0.8,
+      "weight": 1.6
+    },
+    {
+      "id": "rel_005",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_concept_id": "concept_link_lint",
+      "target_concept_id": "concept_wiki",
+      "relation_type": "applies_to",
+      "description": "Link Lint 用于检查 wiki 链接质量。",
+      "evidence_chunk_id": "chk_001",
+      "confidence": 0.76,
+      "weight": 1.52
+    },
+    {
+      "id": "rel_006",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_concept_id": "concept_chunk",
+      "target_concept_id": "concept_embedding_cache",
+      "relation_type": "prerequisite",
+      "description": "chunk 内容 hash 是 embedding 复用的前提。",
+      "evidence_chunk_id": "chk_001",
+      "confidence": 0.7,
+      "weight": 1.4
+    },
+    {
+      "id": "rel_007",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_concept_id": "concept_pgvector",
+      "target_concept_id": "concept_vector_search",
+      "relation_type": "example_of",
+      "description": "pgvector 是向量检索能力的存储实现。",
+      "evidence_chunk_id": "chk_001",
+      "confidence": 0.74,
+      "weight": 1.48
+    },
+    {
+      "id": "rel_008",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_concept_id": "concept_ocr",
+      "target_concept_id": "concept_chunk",
+      "relation_type": "step_of",
+      "description": "OCR 输出进入 chunk 切分。",
+      "evidence_chunk_id": "chk_001",
+      "confidence": 0.72,
+      "weight": 1.44
+    },
+    {
+      "id": "rel_009",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_concept_id": "concept_asr",
+      "target_concept_id": "concept_chunk",
+      "relation_type": "step_of",
+      "description": "ASR 输出进入带时间戳的 chunk。",
+      "evidence_chunk_id": "chk_001",
+      "confidence": 0.72,
+      "weight": 1.44
+    },
+    {
+      "id": "rel_010",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_concept_id": "concept_alias",
+      "target_concept_id": "concept_graph",
+      "relation_type": "applies_to",
+      "description": "概念归一化减少图谱重复节点。",
+      "evidence_chunk_id": "chk_001",
+      "confidence": 0.69,
+      "weight": 1.38
+    },
+    {
+      "id": "rel_011",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_concept_id": "concept_forceatlas2",
+      "target_concept_id": "concept_graph",
+      "relation_type": "applies_to",
+      "description": "ForceAtlas2 用于图谱布局。",
+      "evidence_chunk_id": "chk_001",
+      "confidence": 0.63,
+      "weight": 1.26
+    },
+    {
+      "id": "rel_012",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_concept_id": "concept_sigma",
+      "target_concept_id": "concept_graph",
+      "relation_type": "applies_to",
+      "description": "Sigma.js 用于前端 WebGL 图谱渲染。",
+      "evidence_chunk_id": "chk_001",
+      "confidence": 0.62,
+      "weight": 1.24
+    },
+    {
+      "id": "rel_013",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_concept_id": "concept_model_router",
+      "target_concept_id": "concept_hermes",
+      "relation_type": "applies_to",
+      "description": "ModelRouter 为 Hermes run 注入模型 profile。",
+      "evidence_chunk_id": "chk_001",
+      "confidence": 0.68,
+      "weight": 1.36
+    },
+    {
+      "id": "rel_014",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_concept_id": "concept_celery",
+      "target_concept_id": "concept_hermes",
+      "relation_type": "applies_to",
+      "description": "Celery 调度 Hermes 长任务。",
+      "evidence_chunk_id": "chk_001",
+      "confidence": 0.61,
+      "weight": 1.22
+    },
+    {
+      "id": "rel_015",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_concept_id": "concept_share",
+      "target_concept_id": "concept_access_control",
+      "relation_type": "contains",
+      "description": "只读分享需要独立的匿名访问边界。",
+      "evidence_chunk_id": "chk_001",
+      "confidence": 0.65,
+      "weight": 1.3
+    },
+    {
+      "id": "rel_016",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_concept_id": "concept_password_share",
+      "target_concept_id": "concept_share",
+      "relation_type": "part_of",
+      "description": "分享密码是分享增强配置之一。",
+      "evidence_chunk_id": "chk_001",
+      "confidence": 0.6,
+      "weight": 1.2
+    },
+    {
+      "id": "rel_017",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_concept_id": "concept_expiry",
+      "target_concept_id": "concept_share",
+      "relation_type": "part_of",
+      "description": "分享有效期是分享增强配置之一。",
+      "evidence_chunk_id": "chk_001",
+      "confidence": 0.6,
+      "weight": 1.2
+    },
+    {
+      "id": "rel_018",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_concept_id": "concept_insufficient",
+      "target_concept_id": "concept_qa",
+      "relation_type": "applies_to",
+      "description": "资料不足策略约束问答不编造。",
+      "evidence_chunk_id": "chk_001",
+      "confidence": 0.81,
+      "weight": 1.62
+    },
+    {
+      "id": "rel_019",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_concept_id": "concept_metrics",
+      "target_concept_id": "concept_graph",
+      "relation_type": "related_to",
+      "description": "统计指标展示图谱规模。",
+      "evidence_chunk_id": "chk_001",
+      "confidence": 0.55,
+      "weight": 1.1
+    },
+    {
+      "id": "rel_020",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_concept_id": "concept_cleanup",
+      "target_concept_id": "concept_access_control",
+      "relation_type": "related_to",
+      "description": "补偿清理任务用于删除后的文件系统一致性。",
+      "evidence_chunk_id": "chk_001",
+      "confidence": 0.5,
+      "weight": 1.0
+    },
+    {
+      "id": "rel_021",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_concept_id": "concept_frontmatter",
+      "target_concept_id": "concept_wiki",
+      "relation_type": "part_of",
+      "description": "Frontmatter 是 wiki 页面结构的一部分。",
+      "evidence_chunk_id": "chk_001",
+      "confidence": 0.66,
+      "weight": 1.32
+    },
+    {
+      "id": "rel_022",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_concept_id": "concept_rerank",
+      "target_concept_id": "concept_rag",
+      "relation_type": "part_of",
+      "description": "Rerank 是 RAG 检索后的精排步骤。",
+      "evidence_chunk_id": "chk_001",
+      "confidence": 0.77,
+      "weight": 1.54
+    },
+    {
+      "id": "rel_023",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_concept_id": "concept_startup",
+      "target_concept_id": "concept_wiki",
+      "relation_type": "applies_to",
+      "description": "大创资料会被编译为 LLM Wiki。",
+      "evidence_chunk_id": "chk_001",
+      "confidence": 0.58,
+      "weight": 1.16
+    },
+    {
+      "id": "rel_024",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_concept_id": "concept_course",
+      "target_concept_id": "concept_graph",
+      "relation_type": "applies_to",
+      "description": "课程资料可生成复习知识图谱。",
+      "evidence_chunk_id": "chk_001",
+      "confidence": 0.52,
+      "weight": 1.04
+    },
+    {
+      "id": "rel_025",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_concept_id": "concept_health",
+      "target_concept_id": "concept_insufficient",
+      "relation_type": "related_to",
+      "description": "健康资料场景必须避免专业建议编造。",
+      "evidence_chunk_id": "chk_001",
+      "confidence": 0.57,
+      "weight": 1.14
+    },
+    {
+      "id": "rel_026",
+      "knowledge_base_id": "kb_notelink_project",
+      "source_concept_id": "concept_graph",
+      "target_concept_id": "concept_qa",
+      "relation_type": "contrasts",
+      "description": "图谱用于探索关系，问答用于回答具体问题。",
+      "evidence_chunk_id": "chk_001",
+      "confidence": 0.64,
+      "weight": 1.28
+    }
+  ],
+  "qa_logs": [
+    {
+      "id": "qa_001",
+      "knowledge_base_id": "kb_notelink_project",
+      "question": "RAG 和知识图谱分别起什么作用？",
+      "answer": "RAG 用于基于检索片段生成带引用回答；知识图谱用于展示 wiki 页面和概念之间的关系。",
+      "cited_chunk_ids": [
+        "chk_001",
+        "chk_005"
+      ],
+      "insufficient": 0
+    },
+    {
+      "id": "qa_002",
+      "knowledge_base_id": "kb_notelink_project",
+      "question": "这个项目能诊断疾病吗？",
+      "answer": "资料中没有足够信息判断；NoteLink 只做资料整理和学习参考，不构成专业建议。",
+      "cited_chunk_ids": [
+        "chk_003"
+      ],
+      "insufficient": 1
+    }
+  ],
+  "share_links": [
+    {
+      "id": "share_active_public",
+      "knowledge_base_id": "kb_notelink_project",
+      "share_token": "sh_public_demo",
+      "share_scope": "wiki_graph",
+      "theme": "academic",
+      "status": "active",
+      "view_count": 3
+    },
+    {
+      "id": "share_active_password",
+      "knowledge_base_id": "kb_notelink_project",
+      "share_token": "sh_password_demo",
+      "share_scope": "graph_only",
+      "theme": "dark",
+      "status": "active",
+      "password_hash": "argon2id_fixture_hash"
+    },
+    {
+      "id": "share_expired",
+      "knowledge_base_id": "kb_notelink_project",
+      "share_token": "sh_expired_demo",
+      "share_scope": "kb_overview",
+      "status": "active",
+      "expires_at": "2026-05-01T00:00:00+08:00"
+    },
+    {
+      "id": "share_disabled",
+      "knowledge_base_id": "kb_notelink_project",
+      "share_token": "sh_disabled_demo",
+      "share_scope": "wiki_graph",
+      "status": "disabled",
+      "disabled_at": "2026-05-14T09:00:00+08:00"
+    }
+  ],
+  "processing_tasks": [
+    {
+      "id": "task_uploaded",
+      "task_type": "document_pipeline",
+      "status": "queued",
+      "progress": 0
+    },
+    {
+      "id": "task_parsing",
+      "task_type": "document_pipeline",
+      "status": "running",
+      "progress": 18,
+      "message": "正在解析文本"
+    },
+    {
+      "id": "task_ocr",
+      "task_type": "document_pipeline",
+      "status": "running",
+      "progress": 35,
+      "message": "正在 OCR"
+    },
+    {
+      "id": "task_asr",
+      "task_type": "document_pipeline",
+      "status": "running",
+      "progress": 35,
+      "message": "正在 ASR 转写"
+    },
+    {
+      "id": "task_failed_model",
+      "task_type": "wiki_compile",
+      "status": "failed",
+      "progress": 64,
+      "error_message": "MODEL_ERROR"
+    },
+    {
+      "id": "task_ready",
+      "task_type": "graph_build",
+      "status": "succeeded",
+      "progress": 100
+    }
+  ],
+  "cleanup_jobs": [
+    {
+      "id": "cleanup_doc_deleted",
+      "user_id": "user_demo",
+      "knowledge_base_id": "kb_notelink_project",
+      "document_id": "doc_deleted",
+      "job_type": "delete_document_files",
+      "target_paths_json": [
+        "data/kbs/kb_notelink_project/raw/documents/deleted.pdf"
+      ],
+      "status": "pending"
+    }
+  ]
+}

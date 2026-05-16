@@ -1,0 +1,5 @@
+NoteLink MVP 必须支持文本型 PDF、DOCX、Markdown、TXT、图片 OCR 和音频 ASR。
+
+        MVP 暂不支持 PPT、PPTX、网页剪藏、代码仓库、数据集和视频解析。
+
+        资料外问题应该返回：资料中没有足够信息判断。系统不得编造没有引用来源的结论。

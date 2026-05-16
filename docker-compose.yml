@@ -1,0 +1,36 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: notelink-postgres
+    environment:
+      POSTGRES_DB: notelink
+      POSTGRES_USER: notelink
+      POSTGRES_PASSWORD: notelink
+    ports:
+      - "5432:5432"
+    volumes:
+      - notelink-postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U notelink -d notelink"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  redis:
+    image: redis:7-alpine
+    container_name: notelink-redis
+    ports:
+      - "6379:6379"
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes:
+      - notelink-redis-data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+volumes:
+  notelink-postgres-data:
+  notelink-redis-data:
+

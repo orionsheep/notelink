@@ -1,0 +1,734 @@
+{
+  "version": "2026-05-14",
+  "root": "test_data/fixtures",
+  "source_existing_copies": [
+    {
+      "source": "/Users/mychanging/Downloads/2026大创_知脉图谱_NoteLink_全套材料包/01_申报书与研究总案/NoteLink知脉图谱_项目申报研究与材料总案.docx",
+      "target": "test_data/fixtures/existing/NoteLink知脉图谱_项目申报研究与材料总案.docx"
+    },
+    {
+      "source": "/Users/mychanging/Downloads/2026大创_知脉图谱_NoteLink_全套材料包/02_网站开发方案Spec/NoteLink知脉图谱_网站开发Spec文档.docx",
+      "target": "test_data/fixtures/existing/NoteLink知脉图谱_网站开发Spec文档.docx"
+    },
+    {
+      "source": "/Users/mychanging/Downloads/2026大创_知脉图谱_NoteLink_全套材料包/03_调研与答辩材料/NoteLink知脉图谱_用户调研问卷与访谈方案.docx",
+      "target": "test_data/fixtures/existing/NoteLink知脉图谱_用户调研问卷与访谈方案.docx"
+    },
+    {
+      "source": "/Users/mychanging/Downloads/2026大创_知脉图谱_NoteLink_全套材料包/03_调研与答辩材料/NoteLink知脉图谱_答辩路演与5天冲刺材料.docx",
+      "target": "test_data/fixtures/existing/NoteLink知脉图谱_答辩路演与5天冲刺材料.docx"
+    },
+    {
+      "source": "/Users/mychanging/Downloads/2026大创_知脉图谱_NoteLink_全套材料包/05_官方通知与原始模板/关于2026年大学生创新创业训练计划立项工作.pdf",
+      "target": "test_data/fixtures/existing/关于2026年大学生创新创业训练计划立项工作.pdf"
+    },
+    {
+      "source": "/Users/mychanging/Downloads/2026大创_知脉图谱_NoteLink_全套材料包/05_官方通知与原始模板/河南省高等学校大学生创业项目申报表.doc",
+      "target": "test_data/fixtures/existing/河南省高等学校大学生创业项目申报表.doc"
+    },
+    {
+      "source": "/Users/mychanging/Downloads/2026大创_知脉图谱_NoteLink_全套材料包/05_官方通知与原始模板/河南省高等学校大学生创新训练项目申报表.doc",
+      "target": "test_data/fixtures/existing/河南省高等学校大学生创新训练项目申报表.doc"
+    }
+  ],
+  "coverage_summary": {
+    "valid_extensions": [
+      ".pdf",
+      ".docx",
+      ".doc",
+      ".md",
+      ".markdown",
+      ".txt",
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".webp",
+      ".wav",
+      ".mp3",
+      ".m4a",
+      ".aac"
+    ],
+    "negative_extensions": [
+      ".pptx",
+      ".csv",
+      ".html",
+      ".mp4"
+    ],
+    "source_types": [
+      "pdf_text",
+      "pdf_ocr",
+      "docx",
+      "doc",
+      "markdown",
+      "txt",
+      "image_ocr",
+      "audio_transcript"
+    ],
+    "business_scenarios": [
+      "大创项目资料",
+      "课程复习",
+      "健康资料边界",
+      "分享只读",
+      "跨用户隔离",
+      "删除清理",
+      "模型失败重试"
+    ]
+  },
+  "files": [
+    {
+      "category": "generated_valid",
+      "path": "test_data/fixtures/generated/01_project_overview.md",
+      "filename": "01_project_overview.md",
+      "extension": ".md",
+      "size_bytes": 743,
+      "sha256": "6b8dd53b5ba2911a24e973232bcc533fc78812656caa966f474f0ac9fdca7010",
+      "expected": "上传成功并进入对应解析/OCR/ASR流程"
+    },
+    {
+      "category": "generated_valid",
+      "path": "test_data/fixtures/generated/02_markdown_extension.markdown",
+      "filename": "02_markdown_extension.markdown",
+      "extension": ".markdown",
+      "size_bytes": 281,
+      "sha256": "1779ca1ff368188815dce3b109798f288d740ebae7be129c75ce4a97958c2db4",
+      "expected": "上传成功并进入对应解析/OCR/ASR流程"
+    },
+    {
+      "category": "generated_valid",
+      "path": "test_data/fixtures/generated/03_mvp_scope.txt",
+      "filename": "03_mvp_scope.txt",
+      "extension": ".txt",
+      "size_bytes": 314,
+      "sha256": "ec714d068b4714143e37da7f77d1ec7471b64fa08ed33e49b13d75dac6744673",
+      "expected": "上传成功并进入对应解析/OCR/ASR流程"
+    },
+    {
+      "category": "generated_valid",
+      "path": "test_data/fixtures/generated/04_docx_with_table.docx",
+      "filename": "04_docx_with_table.docx",
+      "extension": ".docx",
+      "size_bytes": 37470,
+      "sha256": "79aa8f2edbc5ea2707ff73e35ff806e42d4570321e6a4bace86b4619ed3a6a4e",
+      "expected": "上传成功并进入对应解析/OCR/ASR流程"
+    },
+    {
+      "category": "generated_valid",
+      "path": "test_data/fixtures/generated/05_text_pdf_semantic_search.pdf",
+      "filename": "05_text_pdf_semantic_search.pdf",
+      "extension": ".pdf",
+      "size_bytes": 1438,
+      "sha256": "0fdaf419165d19cf5a7b44d69a0f280d14fc89fc3d1841ac1e30832823426939",
+      "expected": "上传成功并进入对应解析/OCR/ASR流程"
+    },
+    {
+      "category": "generated_valid",
+      "path": "test_data/fixtures/generated/06_ocr_printed_note.jpeg",
+      "filename": "06_ocr_printed_note.jpeg",
+      "extension": ".jpeg",
+      "size_bytes": 133619,
+      "sha256": "f2ba639a3d3748866276cca5a16629b3cd8d46e889ca3c3a92c246396bd32db0",
+      "expected": "上传成功并进入对应解析/OCR/ASR流程"
+    },
+    {
+      "category": "generated_valid",
+      "path": "test_data/fixtures/generated/06_ocr_printed_note.jpg",
+      "filename": "06_ocr_printed_note.jpg",
+      "extension": ".jpg",
+      "size_bytes": 133619,
+      "sha256": "f2ba639a3d3748866276cca5a16629b3cd8d46e889ca3c3a92c246396bd32db0",
+      "expected": "上传成功并进入对应解析/OCR/ASR流程"
+    },
+    {
+      "category": "generated_valid",
+      "path": "test_data/fixtures/generated/06_ocr_printed_note.png",
+      "filename": "06_ocr_printed_note.png",
+      "extension": ".png",
+      "size_bytes": 115230,
+      "sha256": "b47b86c24ce7b6fad008ca20dab94e151f8f582db55305d0041f758e2b934cda",
+      "expected": "上传成功并进入对应解析/OCR/ASR流程"
+    },
+    {
+      "category": "generated_valid",
+      "path": "test_data/fixtures/generated/06_ocr_printed_note.webp",
+      "filename": "06_ocr_printed_note.webp",
+      "extension": ".webp",
+      "size_bytes": 46234,
+      "sha256": "24ae1685c481e271beeefb159a41c430b8a89e139a22e293a815f157e93d8877",
+      "expected": "上传成功并进入对应解析/OCR/ASR流程"
+    },
+    {
+      "category": "generated_valid",
+      "path": "test_data/fixtures/generated/06_scanned_pdf_from_image.pdf",
+      "filename": "06_scanned_pdf_from_image.pdf",
+      "extension": ".pdf",
+      "size_bytes": 93009,
+      "sha256": "3e985a3853e861a1bb08603448c9ff5c3bec7448e46a767bd26838370fe5b65b",
+      "expected": "上传成功并进入对应解析/OCR/ASR流程"
+    },
+    {
+      "category": "generated_valid",
+      "path": "test_data/fixtures/generated/07_asr_meeting_note.wav",
+      "filename": "07_asr_meeting_note.wav",
+      "extension": ".wav",
+      "size_bytes": 314404,
+      "sha256": "6720fb636bc902cf19e09910868ab3a5e19f4b817b5f4247e2648552dc66712a",
+      "expected": "上传成功并进入对应解析/OCR/ASR流程"
+    },
+    {
+      "category": "generated_valid",
+      "path": "test_data/fixtures/generated/08_asr_meeting_note.mp3",
+      "filename": "08_asr_meeting_note.mp3",
+      "extension": ".mp3",
+      "size_bytes": 29924,
+      "sha256": "8b2c2d11c1735eaab7a4e5e1e2b312d82399aeb94619429848bf32653e205eb7",
+      "expected": "上传成功并进入对应解析/OCR/ASR流程"
+    },
+    {
+      "category": "generated_valid",
+      "path": "test_data/fixtures/generated/09_asr_meeting_note.m4a",
+      "filename": "09_asr_meeting_note.m4a",
+      "extension": ".m4a",
+      "size_bytes": 86829,
+      "sha256": "3d8cfa120339c3e45f13427dac92900824ae8bdbf26dc4e060ccd36dc81dfa90",
+      "expected": "上传成功并进入对应解析/OCR/ASR流程"
+    },
+    {
+      "category": "generated_valid",
+      "path": "test_data/fixtures/generated/10_asr_meeting_note.aac",
+      "filename": "10_asr_meeting_note.aac",
+      "extension": ".aac",
+      "size_bytes": 86488,
+      "sha256": "20e3bbb058cd482d3b20d1668baadc00be580dbd94438543ddf29a2f49876a3f",
+      "expected": "上传成功并进入对应解析/OCR/ASR流程"
+    },
+    {
+      "category": "existing_real_materials",
+      "path": "test_data/fixtures/existing/NoteLink知脉图谱_用户调研问卷与访谈方案.docx",
+      "filename": "NoteLink知脉图谱_用户调研问卷与访谈方案.docx",
+      "extension": ".docx",
+      "size_bytes": 40821,
+      "sha256": "dede181101431dc896562e7fe2530937a470cb7aba8aa118e70af7c3f434b558",
+      "expected": "真实 NoteLink 大创资料，可用于 Demo 正向链路"
+    },
+    {
+      "category": "existing_real_materials",
+      "path": "test_data/fixtures/existing/NoteLink知脉图谱_答辩路演与5天冲刺材料.docx",
+      "filename": "NoteLink知脉图谱_答辩路演与5天冲刺材料.docx",
+      "extension": ".docx",
+      "size_bytes": 42871,
+      "sha256": "3810ea5d8b9c17a888daee33f97799f938835843e80c838cd1f01071fbf36fc8",
+      "expected": "真实 NoteLink 大创资料，可用于 Demo 正向链路"
+    },
+    {
+      "category": "existing_real_materials",
+      "path": "test_data/fixtures/existing/NoteLink知脉图谱_网站开发Spec文档.docx",
+      "filename": "NoteLink知脉图谱_网站开发Spec文档.docx",
+      "extension": ".docx",
+      "size_bytes": 45161,
+      "sha256": "32e9becea5f1f713c44b2479d69d5ff6330452d63abf68e5d12d0c41bf2c81c0",
+      "expected": "真实 NoteLink 大创资料，可用于 Demo 正向链路"
+    },
+    {
+      "category": "existing_real_materials",
+      "path": "test_data/fixtures/existing/NoteLink知脉图谱_项目申报研究与材料总案.docx",
+      "filename": "NoteLink知脉图谱_项目申报研究与材料总案.docx",
+      "extension": ".docx",
+      "size_bytes": 56321,
+      "sha256": "6d4f44434e92cb5151b1d786bade9f47dc151ed0c6255a1c188813c98b14e036",
+      "expected": "真实 NoteLink 大创资料，可用于 Demo 正向链路"
+    },
+    {
+      "category": "existing_real_materials",
+      "path": "test_data/fixtures/existing/关于2026年大学生创新创业训练计划立项工作.pdf",
+      "filename": "关于2026年大学生创新创业训练计划立项工作.pdf",
+      "extension": ".pdf",
+      "size_bytes": 172260,
+      "sha256": "dfbfc7e391b37a7f2a5787a73916b150504cf77fc6c03153e3af4c2c396f9522",
+      "expected": "真实 NoteLink 大创资料，可用于 Demo 正向链路"
+    },
+    {
+      "category": "existing_real_materials",
+      "path": "test_data/fixtures/existing/河南省高等学校大学生创业项目申报表.doc",
+      "filename": "河南省高等学校大学生创业项目申报表.doc",
+      "extension": ".doc",
+      "size_bytes": 51712,
+      "sha256": "3574071ba55b54fb20582c8563f4b4c4b13cfe9225cf2ea596a361a09d479683",
+      "expected": "真实 NoteLink 大创资料，可用于 Demo 正向链路"
+    },
+    {
+      "category": "existing_real_materials",
+      "path": "test_data/fixtures/existing/河南省高等学校大学生创新训练项目申报表.doc",
+      "filename": "河南省高等学校大学生创新训练项目申报表.doc",
+      "extension": ".doc",
+      "size_bytes": 59132,
+      "sha256": "fd66f15beb3ed5b5380b5e8d0601ddb4273f8d19dd969fa9b797c8cb4392b81b",
+      "expected": "真实 NoteLink 大创资料，可用于 Demo 正向链路"
+    },
+    {
+      "category": "edge_cases",
+      "path": "test_data/fixtures/edge/UPPERCASE_EXTENSION.PDF",
+      "filename": "UPPERCASE_EXTENSION.PDF",
+      "extension": ".pdf",
+      "size_bytes": 47,
+      "sha256": "cac865d463a8585be7c91aef45c7b888f1ecb076a1060e4b4db6dfc3fdb35f3a",
+      "expected": "按边界规则处理，不崩溃，不串库，不重复生成核心对象"
+    },
+    {
+      "category": "edge_cases",
+      "path": "test_data/fixtures/edge/blurred_ocr_text.png",
+      "filename": "blurred_ocr_text.png",
+      "extension": ".png",
+      "size_bytes": 211458,
+      "sha256": "e851a0f1096c85538be7683a9994ef6248c06ebb6b156b0f62c64c3a9c6b1441",
+      "expected": "按边界规则处理，不崩溃，不串库，不重复生成核心对象"
+    },
+    {
+      "category": "edge_cases",
+      "path": "test_data/fixtures/edge/duplicate_content_a.txt",
+      "filename": "duplicate_content_a.txt",
+      "extension": ".txt",
+      "size_bytes": 115,
+      "sha256": "991fefc32b588a46d23575355d507d00c6a8beb55beff2fdf527911d7fe5f56b",
+      "expected": "按边界规则处理，不崩溃，不串库，不重复生成核心对象"
+    },
+    {
+      "category": "edge_cases",
+      "path": "test_data/fixtures/edge/duplicate_content_b.md",
+      "filename": "duplicate_content_b.md",
+      "extension": ".md",
+      "size_bytes": 135,
+      "sha256": "66aae6f126abc098202b24e2231bd65536c9a08b24b1b4a9a63c6d3c3596e0ba",
+      "expected": "按边界规则处理，不崩溃，不串库，不重复生成核心对象"
+    },
+    {
+      "category": "edge_cases",
+      "path": "test_data/fixtures/edge/long_chunk_boundary.txt",
+      "filename": "long_chunk_boundary.txt",
+      "extension": ".txt",
+      "size_bytes": 11201,
+      "sha256": "6068319e2baf40b3b6979b5b415cde59d61a4cfa3e017e55e676ec5fe12a704f",
+      "expected": "按边界规则处理，不崩溃，不串库，不重复生成核心对象"
+    },
+    {
+      "category": "edge_cases",
+      "path": "test_data/fixtures/edge/low_contrast_ocr_text.png",
+      "filename": "low_contrast_ocr_text.png",
+      "extension": ".png",
+      "size_bytes": 81053,
+      "sha256": "0b6559b4a9e44bde0a95d9fb0327a525d99119cf451e6946e0677f0d7d5532ff",
+      "expected": "按边界规则处理，不崩溃，不串库，不重复生成核心对象"
+    },
+    {
+      "category": "edge_cases",
+      "path": "test_data/fixtures/edge/mixed_language_aliases.md",
+      "filename": "mixed_language_aliases.md",
+      "extension": ".md",
+      "size_bytes": 210,
+      "sha256": "214e26b4a2dc4c500be663968a24cccb7b63570546b57ce7da8ce6b86a93cdd5",
+      "expected": "按边界规则处理，不崩溃，不串库，不重复生成核心对象"
+    },
+    {
+      "category": "edge_cases",
+      "path": "test_data/fixtures/edge/rotated_ocr_text.jpg",
+      "filename": "rotated_ocr_text.jpg",
+      "extension": ".jpg",
+      "size_bytes": 164244,
+      "sha256": "524078d28eafc9317a2b2dbbed345521da26e03005fe4ca133730474e6b0f172",
+      "expected": "按边界规则处理，不崩溃，不串库，不重复生成核心对象"
+    },
+    {
+      "category": "edge_cases",
+      "path": "test_data/fixtures/edge/six_files_single_upload/upload_1.txt",
+      "filename": "upload_1.txt",
+      "extension": ".txt",
+      "size_bytes": 69,
+      "sha256": "1be6a18f7ebabb4639ee198fdb55087eee068e07d97d52e3caa3d0e54e4ad8bd",
+      "expected": "按边界规则处理，不崩溃，不串库，不重复生成核心对象"
+    },
+    {
+      "category": "edge_cases",
+      "path": "test_data/fixtures/edge/six_files_single_upload/upload_2.txt",
+      "filename": "upload_2.txt",
+      "extension": ".txt",
+      "size_bytes": 69,
+      "sha256": "c95b189dca31388db9143626c523f2e735a9475df806faba2245d3a1ccec9eed",
+      "expected": "按边界规则处理，不崩溃，不串库，不重复生成核心对象"
+    },
+    {
+      "category": "edge_cases",
+      "path": "test_data/fixtures/edge/six_files_single_upload/upload_3.txt",
+      "filename": "upload_3.txt",
+      "extension": ".txt",
+      "size_bytes": 69,
+      "sha256": "dfa137a2e85112b0fc0051f7ebb7e832d99968e1585749141da10dee0be44bdf",
+      "expected": "按边界规则处理，不崩溃，不串库，不重复生成核心对象"
+    },
+    {
+      "category": "edge_cases",
+      "path": "test_data/fixtures/edge/six_files_single_upload/upload_4.txt",
+      "filename": "upload_4.txt",
+      "extension": ".txt",
+      "size_bytes": 69,
+      "sha256": "9862cf3878a1779013a36ee9faaa3763f2cc92f6843510ef36d7e8b6538e20ea",
+      "expected": "按边界规则处理，不崩溃，不串库，不重复生成核心对象"
+    },
+    {
+      "category": "edge_cases",
+      "path": "test_data/fixtures/edge/six_files_single_upload/upload_5.txt",
+      "filename": "upload_5.txt",
+      "extension": ".txt",
+      "size_bytes": 69,
+      "sha256": "d1f0aeeb584d9129a01b675bea8de1179eebebd0bc6572d6a1de6cf092abaf1f",
+      "expected": "按边界规则处理，不崩溃，不串库，不重复生成核心对象"
+    },
+    {
+      "category": "edge_cases",
+      "path": "test_data/fixtures/edge/six_files_single_upload/upload_6.txt",
+      "filename": "upload_6.txt",
+      "extension": ".txt",
+      "size_bytes": 69,
+      "sha256": "c2d8ff941eac4a436598022e6a67cc4222a0e2fbdc5b32e2c854d10fd27c04ad",
+      "expected": "按边界规则处理，不崩溃，不串库，不重复生成核心对象"
+    },
+    {
+      "category": "edge_cases",
+      "path": "test_data/fixtures/edge/tiny_fragments.txt",
+      "filename": "tiny_fragments.txt",
+      "extension": ".txt",
+      "size_bytes": 67,
+      "sha256": "f58755b772b794a308765bc115ad6ef3347356647dd977f503376a2c5e369b1d",
+      "expected": "按边界规则处理，不崩溃，不串库，不重复生成核心对象"
+    },
+    {
+      "category": "edge_cases",
+      "path": "test_data/fixtures/edge/twenty_one_documents_kb/doc_01.txt",
+      "filename": "doc_01.txt",
+      "extension": ".txt",
+      "size_bytes": 80,
+      "sha256": "5759285e21e52f23e4a188644e5dc95863631a851301dd59f235bcf149939af8",
+      "expected": "按边界规则处理，不崩溃，不串库，不重复生成核心对象"
+    },
+    {
+      "category": "edge_cases",
+      "path": "test_data/fixtures/edge/twenty_one_documents_kb/doc_02.txt",
+      "filename": "doc_02.txt",
+      "extension": ".txt",
+      "size_bytes": 80,
+      "sha256": "fddea56a3e268da348b6e838753185bde7a70ec1cbf6d0f7fdcc9ceecaa064f1",
+      "expected": "按边界规则处理，不崩溃，不串库，不重复生成核心对象"
+    },
+    {
+      "category": "edge_cases",
+      "path": "test_data/fixtures/edge/twenty_one_documents_kb/doc_03.txt",
+      "filename": "doc_03.txt",
+      "extension": ".txt",
+      "size_bytes": 80,
+      "sha256": "a80b67ee67818092847fc094cc26a2f577b525ec58a11a277d96b4a724b84842",
+      "expected": "按边界规则处理，不崩溃，不串库，不重复生成核心对象"
+    },
+    {
+      "category": "edge_cases",
+      "path": "test_data/fixtures/edge/twenty_one_documents_kb/doc_04.txt",
+      "filename": "doc_04.txt",
+      "extension": ".txt",
+      "size_bytes": 80,
+      "sha256": "00fb75c62bb58e9d40a39f19bb1c0fbeba6bc4f5b50360e65e1d2d2eec649dc2",
+      "expected": "按边界规则处理，不崩溃，不串库，不重复生成核心对象"
+    },
+    {
+      "category": "edge_cases",
+      "path": "test_data/fixtures/edge/twenty_one_documents_kb/doc_05.txt",
+      "filename": "doc_05.txt",
+      "extension": ".txt",
+      "size_bytes": 80,
+      "sha256": "2003bf19461317968e4157b5b925c8a2a077a7ee0794c703371e8f814e644eed",
+      "expected": "按边界规则处理，不崩溃，不串库，不重复生成核心对象"
+    },
+    {
+      "category": "edge_cases",
+      "path": "test_data/fixtures/edge/twenty_one_documents_kb/doc_06.txt",
+      "filename": "doc_06.txt",
+      "extension": ".txt",
+      "size_bytes": 80,
+      "sha256": "238b82119ded61e800269fe7435a08d760bddf1e4a0b730b951eb29ba3dd9a3f",
+      "expected": "按边界规则处理，不崩溃，不串库，不重复生成核心对象"
+    },
+    {
+      "category": "edge_cases",
+      "path": "test_data/fixtures/edge/twenty_one_documents_kb/doc_07.txt",
+      "filename": "doc_07.txt",
+      "extension": ".txt",
+      "size_bytes": 80,
+      "sha256": "6b2197ec3e386ae288692ddf921b3424d5da02833b930a381008ca84281ce517",
+      "expected": "按边界规则处理，不崩溃，不串库，不重复生成核心对象"
+    },
+    {
+      "category": "edge_cases",
+      "path": "test_data/fixtures/edge/twenty_one_documents_kb/doc_08.txt",
+      "filename": "doc_08.txt",
+      "extension": ".txt",
+      "size_bytes": 80,
+      "sha256": "851832aa3a9cfee2a58db46fa4c4a21aa11de4a9af550b4f624410bad70cba15",
+      "expected": "按边界规则处理，不崩溃，不串库，不重复生成核心对象"
+    },
+    {
+      "category": "edge_cases",
+      "path": "test_data/fixtures/edge/twenty_one_documents_kb/doc_09.txt",
+      "filename": "doc_09.txt",
+      "extension": ".txt",
+      "size_bytes": 80,
+      "sha256": "d6070a0392383d4245eb69386d05442c72a931030416343fbfc7bebe65380027",
+      "expected": "按边界规则处理，不崩溃，不串库，不重复生成核心对象"
+    },
+    {
+      "category": "edge_cases",
+      "path": "test_data/fixtures/edge/twenty_one_documents_kb/doc_10.txt",
+      "filename": "doc_10.txt",
+      "extension": ".txt",
+      "size_bytes": 81,
+      "sha256": "8516805c293495348989833d2dd7d26326751071213e0473759a3b0bd9938493",
+      "expected": "按边界规则处理，不崩溃，不串库，不重复生成核心对象"
+    },
+    {
+      "category": "edge_cases",
+      "path": "test_data/fixtures/edge/twenty_one_documents_kb/doc_11.txt",
+      "filename": "doc_11.txt",
+      "extension": ".txt",
+      "size_bytes": 81,
+      "sha256": "491a9a437ecda69887e4837500a09354a6afd144bb71a4f09707617f8d2fbb60",
+      "expected": "按边界规则处理，不崩溃，不串库，不重复生成核心对象"
+    },
+    {
+      "category": "edge_cases",
+      "path": "test_data/fixtures/edge/twenty_one_documents_kb/doc_12.txt",
+      "filename": "doc_12.txt",
+      "extension": ".txt",
+      "size_bytes": 81,
+      "sha256": "b04c487fc37597f094eef4477a25f4ee7046f52d4df64cde87ed649b647deb88",
+      "expected": "按边界规则处理，不崩溃，不串库，不重复生成核心对象"
+    },
+    {
+      "category": "edge_cases",
+      "path": "test_data/fixtures/edge/twenty_one_documents_kb/doc_13.txt",
+      "filename": "doc_13.txt",
+      "extension": ".txt",
+      "size_bytes": 81,
+      "sha256": "2313303c901358c238495f342c81d968c356f62a1fe9a14fac929c98d9561d9b",
+      "expected": "按边界规则处理，不崩溃，不串库，不重复生成核心对象"
+    },
+    {
+      "category": "edge_cases",
+      "path": "test_data/fixtures/edge/twenty_one_documents_kb/doc_14.txt",
+      "filename": "doc_14.txt",
+      "extension": ".txt",
+      "size_bytes": 81,
+      "sha256": "3875f40c294d9bc73a14bda58d05ca968b936a97f0714c36908a00cd5ea70967",
+      "expected": "按边界规则处理，不崩溃，不串库，不重复生成核心对象"
+    },
+    {
+      "category": "edge_cases",
+      "path": "test_data/fixtures/edge/twenty_one_documents_kb/doc_15.txt",
+      "filename": "doc_15.txt",
+      "extension": ".txt",
+      "size_bytes": 81,
+      "sha256": "a0eefe30aad13e9d5866464d6ed05f5a23a3af3d78308cf16381dc4c35110011",
+      "expected": "按边界规则处理，不崩溃，不串库，不重复生成核心对象"
+    },
+    {
+      "category": "edge_cases",
+      "path": "test_data/fixtures/edge/twenty_one_documents_kb/doc_16.txt",
+      "filename": "doc_16.txt",
+      "extension": ".txt",
+      "size_bytes": 81,
+      "sha256": "34c66dcbb281c3e4c1965ba61d3dd98f5a1a50897dd8f88a6f70b4f90a3c66b0",
+      "expected": "按边界规则处理，不崩溃，不串库，不重复生成核心对象"
+    },
+    {
+      "category": "edge_cases",
+      "path": "test_data/fixtures/edge/twenty_one_documents_kb/doc_17.txt",
+      "filename": "doc_17.txt",
+      "extension": ".txt",
+      "size_bytes": 81,
+      "sha256": "8977ea8e2ba643de1a5826264141de8ffa03e5b2aec9d75eb17a5b2fbd6a0491",
+      "expected": "按边界规则处理，不崩溃，不串库，不重复生成核心对象"
+    },
+    {
+      "category": "edge_cases",
+      "path": "test_data/fixtures/edge/twenty_one_documents_kb/doc_18.txt",
+      "filename": "doc_18.txt",
+      "extension": ".txt",
+      "size_bytes": 81,
+      "sha256": "b1403c5ddb375dc1bf8096eac93e590f2a301740be991b952592691dac535c49",
+      "expected": "按边界规则处理，不崩溃，不串库，不重复生成核心对象"
+    },
+    {
+      "category": "edge_cases",
+      "path": "test_data/fixtures/edge/twenty_one_documents_kb/doc_19.txt",
+      "filename": "doc_19.txt",
+      "extension": ".txt",
+      "size_bytes": 81,
+      "sha256": "91477e11bef3062aec37a05f6d0ac07cce73dc6a0ce10f470217bb88115b23f0",
+      "expected": "按边界规则处理，不崩溃，不串库，不重复生成核心对象"
+    },
+    {
+      "category": "edge_cases",
+      "path": "test_data/fixtures/edge/twenty_one_documents_kb/doc_20.txt",
+      "filename": "doc_20.txt",
+      "extension": ".txt",
+      "size_bytes": 81,
+      "sha256": "4962552772ac9ed4433c3ffbaa5598e4e4ec30718b0ef51ba7efb8bedcbd1729",
+      "expected": "按边界规则处理，不崩溃，不串库，不重复生成核心对象"
+    },
+    {
+      "category": "edge_cases",
+      "path": "test_data/fixtures/edge/twenty_one_documents_kb/doc_21.txt",
+      "filename": "doc_21.txt",
+      "extension": ".txt",
+      "size_bytes": 81,
+      "sha256": "8461bd4e69b6b57f7aa8c33541435700da16abf915826d180d2d30177606ea36",
+      "expected": "按边界规则处理，不崩溃，不串库，不重复生成核心对象"
+    },
+    {
+      "category": "edge_cases",
+      "path": "test_data/fixtures/edge/中文 空格 文件名.txt",
+      "filename": "中文 空格 文件名.txt",
+      "extension": ".txt",
+      "size_bytes": 88,
+      "sha256": "e4442b129f40b967fdd3faf6f35106f8b713c6cacf1e2f50150b098fdd3af802",
+      "expected": "按边界规则处理，不崩溃，不串库，不重复生成核心对象"
+    },
+    {
+      "category": "negative_cases",
+      "path": "test_data/fixtures/negative/corrupt_pdf.pdf",
+      "filename": "corrupt_pdf.pdf",
+      "extension": ".pdf",
+      "size_bytes": 32,
+      "sha256": "59ae2f82625d226440dd9dd7c415bae6edb945c480f73c1cb992939a9d651479",
+      "expected": "被前端或后端拒绝，返回明确错误或进入 failed 且可查看原因"
+    },
+    {
+      "category": "negative_cases",
+      "path": "test_data/fixtures/negative/duration_61min_silent.wav",
+      "filename": "duration_61min_silent.wav",
+      "extension": ".wav",
+      "size_bytes": 117120044,
+      "sha256": "e138d4cfb83c2372a5b01d8e91ba44ca938bced01e285f778b7d2e5d31d6ff83",
+      "expected": "被前端或后端拒绝，返回明确错误或进入 failed 且可查看原因"
+    },
+    {
+      "category": "negative_cases",
+      "path": "test_data/fixtures/negative/empty.pdf",
+      "filename": "empty.pdf",
+      "extension": ".pdf",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected": "被前端或后端拒绝，返回明确错误或进入 failed 且可查看原因"
+    },
+    {
+      "category": "negative_cases",
+      "path": "test_data/fixtures/negative/empty.txt",
+      "filename": "empty.txt",
+      "extension": ".txt",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected": "被前端或后端拒绝，返回明确错误或进入 failed 且可查看原因"
+    },
+    {
+      "category": "negative_cases",
+      "path": "test_data/fixtures/negative/empty.wav",
+      "filename": "empty.wav",
+      "extension": ".wav",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected": "被前端或后端拒绝，返回明确错误或进入 failed 且可查看原因"
+    },
+    {
+      "category": "negative_cases",
+      "path": "test_data/fixtures/negative/noisy_audio_should_fail_asr.wav",
+      "filename": "noisy_audio_should_fail_asr.wav",
+      "extension": ".wav",
+      "size_bytes": 160044,
+      "sha256": "9d37479232b800629d573315544e4a135e217f5aaf7d6b6c230b009453e362f8",
+      "expected": "被前端或后端拒绝，返回明确错误或进入 failed 且可查看原因"
+    },
+    {
+      "category": "negative_cases",
+      "path": "test_data/fixtures/negative/oversize_audio_101mb.wav",
+      "filename": "oversize_audio_101mb.wav",
+      "extension": ".wav",
+      "size_bytes": 105906176,
+      "sha256": "e06d5ecbf62e5c1621ecdb62794f4c0e78f2882609eed5b08524ab8a2e3f145f",
+      "expected": "被前端或后端拒绝，返回明确错误或进入 failed 且可查看原因"
+    },
+    {
+      "category": "negative_cases",
+      "path": "test_data/fixtures/negative/oversize_document_21mb.txt",
+      "filename": "oversize_document_21mb.txt",
+      "extension": ".txt",
+      "size_bytes": 22020096,
+      "sha256": "e5699dfba328f8ea58f0cec082bb38bd21137651b3c01e3a14cc62cbca2697ff",
+      "expected": "被前端或后端拒绝，返回明确错误或进入 failed 且可查看原因"
+    },
+    {
+      "category": "negative_cases",
+      "path": "test_data/fixtures/negative/unsupported_dataset.csv",
+      "filename": "unsupported_dataset.csv",
+      "extension": ".csv",
+      "size_bytes": 35,
+      "sha256": "8628ccc605283e38a08d8476c6ed0b25144a208598f449bded9a0b50a159d7b5",
+      "expected": "被前端或后端拒绝，返回明确错误或进入 failed 且可查看原因"
+    },
+    {
+      "category": "negative_cases",
+      "path": "test_data/fixtures/negative/unsupported_presentation.pptx",
+      "filename": "unsupported_presentation.pptx",
+      "extension": ".pptx",
+      "size_bytes": 16,
+      "sha256": "9be8fb3428ac7db448ca63a34a89273306902a6a61198ceec076b8dc93574ebb",
+      "expected": "被前端或后端拒绝，返回明确错误或进入 failed 且可查看原因"
+    },
+    {
+      "category": "negative_cases",
+      "path": "test_data/fixtures/negative/unsupported_video.mp4",
+      "filename": "unsupported_video.mp4",
+      "extension": ".mp4",
+      "size_bytes": 17,
+      "sha256": "9d328b6e27c0cdf2127e3eac92c36473ff57afa57211fa95e67395e955dc5208",
+      "expected": "被前端或后端拒绝，返回明确错误或进入 failed 且可查看原因"
+    },
+    {
+      "category": "negative_cases",
+      "path": "test_data/fixtures/negative/unsupported_webpage.html",
+      "filename": "unsupported_webpage.html",
+      "extension": ".html",
+      "size_bytes": 60,
+      "sha256": "e42b3c2b02e9bcbd730be8b6293df000f0fda9b32d5ec97d7ec8eb1efac4a6ab",
+      "expected": "被前端或后端拒绝，返回明确错误或进入 failed 且可查看原因"
+    },
+    {
+      "category": "negative_cases",
+      "path": "test_data/fixtures/negative/wrong_extension_pdf_named_txt.txt",
+      "filename": "wrong_extension_pdf_named_txt.txt",
+      "extension": ".txt",
+      "size_bytes": 48,
+      "sha256": "00064c6479f798e7f7f3705cbe37d782a947efe36c96e252fa22d0313f75bb0f",
+      "expected": "被前端或后端拒绝，返回明确错误或进入 failed 且可查看原因"
+    },
+    {
+      "category": "expected_structured_data",
+      "path": "test_data/fixtures/expected/acceptance_cases.json",
+      "filename": "acceptance_cases.json",
+      "extension": ".json",
+      "size_bytes": 8044,
+      "sha256": "32785bd6effea1b6594f45195b24d0af98841a1994b2bbf6ae2e442a5c09dbc0"
+    },
+    {
+      "category": "expected_structured_data",
+      "path": "test_data/fixtures/expected/notelink_seed_dataset.json",
+      "filename": "notelink_seed_dataset.json",
+      "extension": ".json",
+      "size_bytes": 53483,
+      "sha256": "bbe9a12247b25c18fa0afd5ec0fd9afe309232460f38d5213b1d1ee46004658e"
+    }
+  ]
+}
